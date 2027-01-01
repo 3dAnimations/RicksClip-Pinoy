@@ -1,6 +1,6 @@
 ---
 name: ricks-clip
-description: "Unified Josh video skill — ONE skill for all vertical videos (merged ricks-clip + pinoy-urban-legends + social-thumbnail + caption-design + audio-engineering + storytelling + quality-inspection). FIRST ask the genre: horror (Pinoy Urban Legends mode) or normal storytelling (Josh lane). Covers script/hooks, cast, storyboard approval, preview, 1080p30 final, captions, thumbnails/covers, audio/SFX/music, QA gates, packaging, scheduling/posting. Full legacy texts archived in docs/legacy-*.md."
+description: "Unified Josh video skill — ONE skill for all vertical videos (merged ricks-clip + pinoy-urban-legends + social-thumbnail + caption-design + audio-engineering + storytelling + quality-inspection). FIRST ask the genre: horror (Pinoy Urban Legends mode) or normal storytelling (Josh lane). Covers script/hooks, cast, storyboard approval, preview, 1080p30 final, captions, thumbnails/covers, audio/SFX/music, QA gates, packaging, delivery. Full legacy texts archived in docs/legacy-*.md."
 ---
 
 # Ricks Clip — Unified Video Skill (Josh)
@@ -82,9 +82,10 @@ and posting targets below — everything else in this skill is shared.
 8. **Package** in `Vids/Final/<slug>/`: master `<slug>-1080p30.mp4`,
    `Extras/<slug>-Share-1080p30.mp4`, `Extras/Cover.jpg` (Section 6),
    `Extras/Caption.txt` (Section 5 hashtags), `Extras/<slug>.srt`.
-9. **Log + post only on Josh's go.** Append dated entries to `brain/BRAIN.md` +
+9. **Log + hand off only on Josh's go.** Append dated entries to `brain/BRAIN.md` +
    the project note (`brain/11-Studio/Projects/<Title>/`) and run `npm run graphify`
-   the same turn. Posting/scheduling: Section 10.
+   the same turn. **Posting/scheduling is NOT in this skill** — it lives in the
+   owner's local system (Section 10); this skill ends at the packaged delivery.
 
 ## 2. NORMAL storytelling mode (Josh lane defaults)
 
@@ -109,7 +110,7 @@ and posting targets below — everything else in this skill is shared.
 | Length | **2:00–2:30 max** (hard cap 150s) |
 | Music bed | `Music/ominous_horror_story_ambient.mp3` (crossfade-looped if >90s, ~20 dB under voice) |
 | Review gate | Storyboard stills → approve → **direct 1080p30 final** (skip 480p preview) |
-| Posting window | `21:00–24:00` Asia/Manila via `brain/pending-uploads.json` + `tools/auto_upload.py` (20:55 warning) |
+| Posting | Outside this skill — the owner's local system schedules and posts (Section 10) |
 
 **Episode format:** Josh intro + map zoom → sharp dread hook (5–10s) → fast explain +
 **3 survival rules max** + stakes → walk-in & night escalation (clock stamps, rule
@@ -262,20 +263,18 @@ Plus the RULEBOOK motion gate (mandatory):
 ≤2 hard cuts. **Fix failures or disclose them honestly in the report — never claim
 PASS falsely.** Also: still from the middle of EVERY shot on a contact sheet before delivery.
 
-## 10. Posting & scheduling (only on Josh's go)
+## 10. Delivery & handoff (posting is NOT in this skill)
 
-- Queue: `brain/pending-uploads.json` items (approved + targets) → `python3 tools/auto_upload.py schedule`
-  picks the next slot in the **21:00–24:00** Asia/Manila window; watchdog
-  (`auto_upload.py watch`, lockfile single-instance) uploads at the slot with
-  partial-progress saving + 15-min backoff retries. Reminder fires 20:55.
-- **TikTok:** always `@aintjoshhh_` (autotok session `pinoy`, `TT_ACCOUNT=pinoy`)
-  via Studio UI scripts in `tools/tiktok-auto-uploader/` (`ui_upload.py` custom
-  cover → flip public; `ui_delete.py`, `ui_flip_public.py`). Never @projectzeroooo.
-- **FB/IG:** `tools/meta-uploader/upload_meta_reel.py` (one Composer upload,
-  FB Page + linked IG, custom cover, `META_TARGETS`).
-- **YouTube:** only when Josh specifies (Publishing Automation server on :8787;
-  +force-ssl scope verified for privacy flips/metadata).
-- Normal-storytelling posts use the same targets/tools unless Josh says otherwise.
+- This skill ends at the packaged delivery in §1.8: master, Share copy,
+  `Cover.jpg`, `Caption.txt` (title/hook/hashtags), and `.srt` sidecar.
+- **Scheduling, queueing, reminders, and uploading are handled by the
+  owner's local system** — intentionally not documented here, so this skill
+  stays portable to any machine or AI. Never invent a posting time, queue,
+  or upload tool inside this skill.
+- Publish/post **only on the owner's explicit go**. Hand over the package
+  paths + `Caption.txt` text so the owner's system/operator can post it.
+- If the owner's system needs a cover at post time, use the package's custom
+  `Cover.jpg` (§6) — never a random auto-frame.
 
 ## 11. Asset map (where things live)
 

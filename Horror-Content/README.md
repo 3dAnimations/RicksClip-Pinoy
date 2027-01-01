@@ -211,5 +211,5 @@ Horror-Content/
 ## Relationship to Existing Production
 
 - **Project Zero** (English survival-horror monster episodes: Slender Man, Black Lady, Grim Reaper, Minotaur) lives in `Skill/project-zero/` — a separate series with its own saved monster catalog. Vault legends about similar figures (e.g. Philippines White Lady vs. the Project Zero White Lady variant) are documented here as folklore entries; link across, don't duplicate research.
-- **Pending uploads** are tracked in `brain/pending-uploads.json` (the studio source of truth for what still needs posting, with the 22:00 posting window and snooze rules).
+- **Pending uploads** are tracked by the studio's own local system (not this skill) — this vault only records research, scripts, and published/performance notes.
 - **Published videos** from this vault go under `Published/` per platform, with performance reports in `Performance/` using `Templates/Content-Performance-Template.md`.

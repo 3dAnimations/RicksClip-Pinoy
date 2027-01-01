@@ -20,7 +20,7 @@ Both source skills remain **intact** on disk for existing projects (e.g., `Proje
 | **Target Length** | **2:00–2:30 MAXIMUM** (hard cap **150s**; ~250–310 Tagalog/Taglish words depending on pacing — always verify against real audio before final). |
 | **Ratio & Output** | **9:16 Portrait 1080×1920 only**, 30 fps H.264/AAC, −14 LUFS. No 4:5/3:4 variants. |
 | **Review Gate** | **Ordered frame-by-frame storyboard stills** (no 480p preview video to save usage) → approve → **direct 1080p30 final** + QA. |
-| **Posting Window** | Standing rule in `brain/BRAIN.md`: **`9pm - 12am`** (`21:00–24:00` Asia/Manila, `brain/pending-uploads.json`). |
+| **Posting** | Handled by the owner's local system — not part of this skill (see `SKILL.md` §10). |
 
 ## What Comes From Where (No Duplication)
 
@@ -66,7 +66,7 @@ Before drafting any new Pinoy urban legend:
 1. Check `Horror-Content/README.md`, `Philippines-Urban-Legends-Master-Dataset.md`, and `Horror-Content/Urban-Legends/Asia/Philippines/` for existing entries to prevent duplicates.
 2. Research the Philippine origin, regional variations, earliest documented mentions, and reported encounters; save URLs/dates in `Horror-Content/Source-Links/` and fill the legend entry.
 3. Separate **documented history / folklore tradition** from **fictional survival adaptation**. Never invent real eyewitness quotes, dates, or news events.
-4. Check `brain/pending-uploads.json` and remind Josh if there is a pending upload (honoring `snoozeUntil`, except the 20:55 pre-21:00 warning).
+4. Posting/scheduling is the owner's local system, not this skill — skip queue checks here; deliver the packaged final and hand off (SKILL.md §10).
 5. Check the last 10 shorts' retention drop zone (start / middle / end) per `Horror-Content/Performance/Audience-Feedback/Swipe-Jail-Analysis-2026-12-30.md` before locking the script; log a 1-line diagnosis in the episode's brain note.
 
 ## Monster & Origin-World Workflow
@@ -115,5 +115,5 @@ Before drafting any new Pinoy urban legend:
    - `Extras/Caption.txt` (Tagalog question title + 1–2 line hook + brief folklore-inspired disclaimer + comment-trigger question + **5 hashtags**, e.g. `#PinoyUrbanLegends #Baclayon #Bohol #TagalogHorror #KwentoNgKatatakutan`)
    - `Extras/<Episode>.srt`
    - Run `python3 studio/ricks-clip/tools/study/qa_motion.py <master.mp4>`, verify ffprobe duration (≤150s), H.264/AAC stream match, −14 LUFS, caption sync/contrast, and cover QC checklist. Fix or disclose any issues.
-8. **Cleanup, Logging & Upload Prep:** Keep raw audio + aligned timings in `Narration/<slug>/`, final package in `Vids/Final/<Episode>/`, and storyboard stills in `review/`. Remove temp render caches (OS-detected temp dir, never hardcoded paths). Log results/metrics in `brain/BRAIN.md` + `brain/11-Studio/Projects/<Title>/`, update `Horror-Content/`, run `npm run graphify`, and queue in `brain/pending-uploads.json` if scheduled.
-   - **TikTok custom cover rule:** Upload via `tools/tiktok-auto-uploader/ui_upload.py` (do **not** use `autotok --cover`, it drops custom covers). Standing posting window: `9pm - 12am` (`21:00–24:00`).
+8. **Cleanup, Logging & Upload Prep:** Keep raw audio + aligned timings in `Narration/<slug>/`, final package in `Vids/Final/<Episode>/`, and storyboard stills in `review/`. Remove temp render caches (OS-detected temp dir, never hardcoded paths). Log results/metrics in `brain/BRAIN.md` + `brain/11-Studio/Projects/<Title>/`, update `Horror-Content/`, run `npm run graphify`, and hand the package off for posting (posting/scheduling lives in the owner's local system, not this skill).
+   - **TikTok custom cover rule:** the published post must use the package's custom `Cover.jpg` via the owner's posting flow — never a random auto-frame (there is no reliable `--cover` shortcut; verify the custom cover landed before going public).

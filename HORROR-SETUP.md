@@ -14,7 +14,7 @@ Authoritative detail: `SKILL.md` §3 + `docs/legacy-pinoy-urban-legends.md`.
 | Length | 2:00–2:30 max (hard cap 150s); 3 survival rules max; loop ending |
 | Music bed | `assets/audio/ominous_horror_story_ambient.mp3` (~20 dB under voice, crossfade-loop if >90s) |
 | Review gate | Storyboard stills → Josh approves → direct 1080p30 final (skip 480p preview) |
-| Posting | 21:00–24:00 Asia/Manila window (SKILL.md §9) |
+| Posting | Outside this skill — owner's local system schedules/posts (SKILL.md §10) |
 
 ## Bundled horror assets
 
