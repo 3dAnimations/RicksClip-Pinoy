@@ -17,7 +17,7 @@ characters**, inside **our current skill’s Pinoy sets + locked Josh brand char
 
 ## Phase 1 status (2026-12-24)
 - [x] Kit + walk layers copied into the project; `/home/claude` paths patched; font bundled.
-- [x] Blender 4.1.1 portable downloaded to `~/opt/blender-4.1.1-linux-x64/` (apt’s 5.0 is too new for the kit’s `BLENDER_EEVEE` naming).
+- [x] Blender 5.3.1 portable in `~/opt/blender-5.3.1-linux-x64/` (updated 2027-01-01; render scripts migrated to Eevee Next via the dual-version `_setup_eevee` helper — legacy 4.1.1 kept in `~/opt` as fallback and still runs the same scripts).
       Missing `libSM.so.6`/`libICE.so.6` solved without sudo: `apt-get download libsm6 libice6`
       extracted to `~/opt/blender-deps`, run with
       `LD_LIBRARY_PATH=$HOME/opt/blender-deps/usr/lib/x86_64-linux-gnu`.

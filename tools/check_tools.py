@@ -73,10 +73,15 @@ def find_blender():
                       ("C:/Program Files/Blender Foundation",
                        "Blender */blender.exe")):
         cands += sorted(Path(base).expanduser().glob(pat))
-    for c in dict.fromkeys(cands):
-        if c.is_file():
-            return c
-    return None
+    found = [c for c in dict.fromkeys(cands) if c.is_file()]
+    if not found:
+        return None
+
+    def _ver(c):
+        m = re.search(r"blender-(\d+)\.(\d+)", str(c), re.I)
+        return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+
+    return max(found, key=_ver)  # prefer the newest Blender in ~/opt
 
 
 def find_browser():
@@ -147,9 +152,10 @@ def collect():
         m = re.search(r"Blender (\d+)\.", det)
         ok = bool(m and int(m.group(1)) >= 4)
         det = f"{det} ({bl})"
-    out.append(check("blender 4.x", ok, det,
-                     "Install Blender 4.x from blender.org"
-                     " (portable Linux build in ~/opt also accepted)"))
+    out.append(check("blender 5.3.1 (or legacy 4.1.1)", ok, det,
+                     "Install Blender 5.3.1 from blender.org"
+                     " (portable build in ~/opt accepted; legacy 4.1.1"
+                     " also works — render scripts are dual-version)"))
     br = find_browser()
     out.append(check("chromium/edge browser", bool(br), br or "",
                      "Windows: Microsoft Edge (auto). Else install Chromium/Brave"

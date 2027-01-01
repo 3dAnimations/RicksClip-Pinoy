@@ -30,7 +30,7 @@ and never uses sudo — those are listed with their official source in §1.
 |---|---|---|
 | **Python 3.10+** | All `tools/*.py`, Blender set scripts, QA gate | python.org / `apt install python3` / `brew install python` |
 | **Node.js 18+** | Frame rendering (`tools/render_pc.mjs`, `render.mjs`) | nodejs.org |
-| **Blender 4.x** | 3D sets, EEVEE (`blender/`, `blender-mix/`) | blender.org — verify: `blender --version` |
+| **Blender 5.3.1** (current; render scripts also run on legacy 4.1.1) | 3D sets, EEVEE/Eevee Next (`blender/`, `blender-mix/`) | blender.org — verify: `blender --version` |
 | **ffmpeg** (with **libass**) | Voice tightening, timing fallback, final mux + caption burn-in (`ass` filter) | ffmpeg.org / `apt install ffmpeg` / `brew install ffmpeg` — verify: `ffmpeg -filters \| grep ass` |
 | **Chromium/Editor browser** | Renders the canvas frames | Windows: Microsoft Edge is used automatically. Else Brave, or `npx playwright install chromium` |
 
@@ -92,7 +92,7 @@ required by this workflow, and the AI never asks for or handles the user's key.
 
 ```bash
 ffmpeg -filters 2>/dev/null | grep -w ass      # libass present for caption burn-in
-blender --version                              # Blender 4.x
+blender --version                              # Blender 5.3.1 (or legacy 4.1.1)
 python3 -c "import PIL, numpy, cv2, soundfile; print('py deps ok')"
 # thumbnail smoke test (no Blender/GPU needed):
 uv run --with pillow --with numpy python3 tools/make_thumbnail.py \

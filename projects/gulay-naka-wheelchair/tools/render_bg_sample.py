@@ -11,12 +11,15 @@ RND = random.Random(7)
 
 for o in list(bpy.data.objects): bpy.data.objects.remove(o, do_unlink=True)
 sc = bpy.context.scene
-sc.render.engine = "BLENDER_EEVEE"
+try: sc.render.engine = "BLENDER_EEVEE_NEXT"
+except Exception: sc.render.engine = "BLENDER_EEVEE"
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = 1080, 1920, 65
 sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 92
 try: sc.eevee.taa_render_samples = 24
 except Exception: pass
 try: sc.eevee.use_gtao = True
+except Exception: pass
+try: sc.eevee.use_raytracing = True
 except Exception: pass
 try: sc.view_settings.look = "Punchy"
 except Exception: pass

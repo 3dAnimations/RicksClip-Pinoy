@@ -198,24 +198,67 @@ def living_room():
         z=.024 if (x/1.67)**2+((y+1.43)/1.063)**2<1 else .002
         cube(x,y,z,.017,.049,.002,pick(palette),0,(0,0,rand(-pi,pi)))
 
+def _add_glare(sc,bloom):
+    """Eevee Next bloom replacement: Compositor Glare (Fog Glow)."""
+    thr,inten,radius=bloom
+    ng=getattr(sc,'compositing_node_group',None)
+    if ng is None:
+        ng=bpy.data.node_groups.new('Comp','CompositorNodeTree')
+        sc.compositing_node_group=ng
+    outs=[n for n in ng.nodes if n.bl_idname=='NodeGroupOutput']
+    if not outs:
+        ng.interface.new_socket(name='Image',in_out='INPUT',socket_type='NodeSocketColor')
+        ng.interface.new_socket(name='Image',in_out='OUTPUT',socket_type='NodeSocketColor')
+        out=ng.nodes.new('NodeGroupOutput'); out.location=(320,0)
+    else:
+        out=outs[0]
+    gl=next((n for n in ng.nodes if n.bl_idname=='CompositorNodeGlare'),None)
+    if gl is None:
+        rl=ng.nodes.new('CompositorNodeRLayers'); rl.location=(-320,0)
+        gl=ng.nodes.new('CompositorNodeGlare'); gl.location=(0,0)
+        ng.links.new(rl.outputs['Image'],gl.inputs['Image'])
+        ng.links.new(gl.outputs['Image'],out.inputs['Image'])
+    gl.inputs['Type'].default_value='Fog Glow'
+    gl.inputs['Threshold'].default_value=thr
+    gl.inputs['Strength'].default_value=max(0.0,min(1.0,inten*10.0))
+    gl.inputs['Size'].default_value=max(0.05,min(1.0,radius/8.0))
+    try: gl.inputs['Quality'].default_value='HIGH'
+    except Exception: pass
+
+def _setup_eevee(sc,samples=16,bloom=None,gtao_distance=None):
+    """Eevee setup for Blender 4.1 (legacy) and >=4.2/5.x (Eevee Next)."""
+    for _eng in ('BLENDER_EEVEE_NEXT','BLENDER_EEVEE'):
+        try: sc.render.engine=_eng; break
+        except Exception: pass
+    ee=sc.eevee
+    def _set(k,v):
+        try: setattr(ee,k,v)
+        except Exception: pass
+    _set('taa_render_samples',samples)
+    if hasattr(ee,'use_bloom'):  # legacy Eevee (4.1)
+        _set('use_gtao',True)
+        if gtao_distance is not None: _set('gtao_distance',gtao_distance)
+        _set('use_soft_shadows',True); _set('shadow_cascade_size','2048'); _set('shadow_cube_size','1024')
+        _set('use_ssr',True); _set('use_ssr_refraction',False)
+        if bloom:
+            ee.use_bloom=True
+            ee.bloom_threshold,ee.bloom_intensity,ee.bloom_radius=bloom
+    else:  # Eevee Next: raytraced shadows/reflections, glare for bloom
+        _set('use_raytracing',True); _set('use_shadows',True)
+        _set('shadow_ray_count',2); _set('shadow_step_count',6)
+        if bloom: _add_glare(sc,bloom)
+
 def build(name,capture=None):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc=art['sc']=bpy.context.scene
     art['mats'].clear()
     art['shapes'].clear()
     art['rng'].seed(1012027)
-    sc.render.engine='BLENDER_EEVEE'
     sc.render.resolution_x,sc.render.resolution_y=1080,1920
     sc.render.resolution_percentage=int(os.getenv('NY_SIZE',100))
     sc.render.image_settings.file_format='JPEG'
     sc.render.image_settings.quality=97
-    sc.eevee.taa_render_samples=int(os.getenv('NY_SAMPLES',16 if name=='mesa' else 8))
-    sc.eevee.use_gtao=True
-    sc.eevee.gtao_distance=.51
-    sc.eevee.use_bloom=True
-    sc.eevee.bloom_threshold=.84
-    sc.eevee.bloom_intensity=.092
-    sc.eevee.bloom_radius=6.5
+    _setup_eevee(sc,int(os.getenv('NY_SAMPLES',16 if name=='mesa' else 8)),bloom=(.84,.092,6.5),gtao_distance=.51)
     sc.view_settings.view_transform='AgX'
     sc.view_settings.look='AgX - Medium High Contrast'
     sc.view_settings.exposure=-.97

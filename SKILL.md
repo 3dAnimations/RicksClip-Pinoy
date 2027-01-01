@@ -14,7 +14,7 @@ Before the genre gate, on every new session/project:
 
 1. Run the checker (installs **nothing**, stdlib only):
    `python3 tools/check_tools.py` (Windows: `py tools\check_tools.py`).
-   It verifies Python 3.10+, Node 18+, npm, ffmpeg+libass, Blender 4.x,
+   It verifies Python 3.10+, Node 18+, npm, ffmpeg+libass, Blender 5.3.1 (or legacy 4.1.1),
    a Chromium/Edge browser, the `playwright` Node package, the Python
    packages (pillow/numpy/scipy/opencv/soundfile/pyloudnorm), and that the
    bundled files are intact — incl. `CHARACTER-REFERENCES.md`,
