@@ -1,0 +1,381 @@
+{
+ "duration": 74.919125,
+ "frames30": 2248,
+ "source": "silence-align (cost 2.16)",
+ "segments": [
+  [
+   0.0,
+   0.502902
+  ],
+  [
+   0.692154,
+   1.350952
+  ],
+  [
+   1.84458,
+   4.446168
+  ],
+  [
+   5.133946,
+   6.240794
+  ],
+  [
+   6.748707,
+   8.69059
+  ],
+  [
+   9.195601,
+   10.729025
+  ],
+  [
+   11.300771,
+   11.882154
+  ],
+  [
+   12.24873,
+   12.853696
+  ],
+  [
+   13.389116,
+   13.833129
+  ],
+  [
+   14.401814,
+   15.107029
+  ],
+  [
+   15.621882,
+   16.781088
+  ],
+  [
+   17.326417,
+   18.420522
+  ],
+  [
+   18.807234,
+   19.350045
+  ],
+  [
+   19.949864,
+   20.965533
+  ],
+  [
+   21.430816,
+   22.575283
+  ],
+  [
+   23.14356,
+   24.34542
+  ],
+  [
+   24.634467,
+   26.273401
+  ],
+  [
+   26.531859,
+   27.776349
+  ],
+  [
+   28.335805,
+   30.699229
+  ],
+  [
+   31.227234,
+   34.053424
+  ],
+  [
+   34.577211,
+   35.643469
+  ],
+  [
+   36.026077,
+   37.267687
+  ],
+  [
+   37.787755,
+   39.256939
+  ],
+  [
+   39.597732,
+   40.322562
+  ],
+  [
+   40.645397,
+   43.083923
+  ],
+  [
+   43.606349,
+   45.370159
+  ],
+  [
+   45.715873,
+   47.173515
+  ],
+  [
+   47.67771,
+   49.190091
+  ],
+  [
+   49.566599,
+   51.246961
+  ],
+  [
+   51.835828,
+   53.660272
+  ],
+  [
+   53.800748,
+   54.017438
+  ],
+  [
+   54.550431,
+   56.741066
+  ],
+  [
+   57.221927,
+   59.807732
+  ],
+  [
+   60.231837,
+   62.626689
+  ],
+  [
+   63.181224,
+   63.70873
+  ],
+  [
+   63.991474,
+   64.864399
+  ],
+  [
+   65.013447,
+   65.590522
+  ],
+  [
+   65.804694,
+   67.024649
+  ],
+  [
+   67.366304,
+   69.181859
+  ],
+  [
+   69.686848,
+   70.070816
+  ],
+  [
+   70.481927,
+   71.907846
+  ],
+  [
+   72.224626,
+   73.670476
+  ],
+  [
+   74.160748,
+   74.734898
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Hi,",
+   "s": 0.0,
+   "e": 0.503
+  },
+  {
+   "text": "I'm Josh.",
+   "s": 0.692,
+   "e": 1.351
+  },
+  {
+   "text": "Kailan ba naging masama ang magtanong kung okay pa kayo?",
+   "s": 1.845,
+   "e": 4.446
+  },
+  {
+   "text": "Alas-onse na ng gabi.",
+   "s": 5.134,
+   "e": 6.241
+  },
+  {
+   "text": "Nakita ni Rafael na online si Camille.",
+   "s": 6.749,
+   "e": 8.691
+  },
+  {
+   "text": "Tatlong oras na ang huli niyang chat:",
+   "s": 9.196,
+   "e": 10.729
+  },
+  {
+   "text": "\"Kamusta ka?",
+   "s": 11.301,
+   "e": 11.882
+  },
+  {
+   "text": "Kumain ka na?\"",
+   "s": 12.249,
+   "e": 12.854
+  },
+  {
+   "text": "Seen.",
+   "s": 13.389,
+   "e": 13.833
+  },
+  {
+   "text": "Walang reply.",
+   "s": 14.402,
+   "e": 15.107
+  },
+  {
+   "text": "Kaya nag-type na naman siya.",
+   "s": 15.622,
+   "e": 16.781
+  },
+  {
+   "text": "\"Sorry kung makulit ako.",
+   "s": 17.326,
+   "e": 18.421
+  },
+  {
+   "text": "Busy ka ba?\"",
+   "s": 18.807,
+   "e": 19.35
+  },
+  {
+   "text": "Pinindot niya ang send...",
+   "s": 19.95,
+   "e": 20.966
+  },
+  {
+   "text": "tapos nagsisi agad.",
+   "s": 21.431,
+   "e": 22.575
+  },
+  {
+   "text": "Kasi sa utak ni Rafael,",
+   "s": 23.144,
+   "e": 24.345
+  },
+  {
+   "text": "kapag biglang tumahimik si Camille,",
+   "s": 24.634,
+   "e": 26.273
+  },
+  {
+   "text": "parang may mali na sa kanya.",
+   "s": 26.532,
+   "e": 27.776
+  },
+  {
+   "text": "Hindi \"clingy\" ang lalaking gusto lang ng sagot.",
+   "s": 28.336,
+   "e": 30.699
+  },
+  {
+   "text": "Takot lang siyang mapagod sa kakahula kung mahal pa ba siya.",
+   "s": 31.227,
+   "e": 34.053
+  },
+  {
+   "text": "Pero sa kabilang banda,",
+   "s": 34.577,
+   "e": 35.643
+  },
+  {
+   "text": "hindi rin manhid si Camille.",
+   "s": 36.026,
+   "e": 37.268
+  },
+  {
+   "text": "Tuwing bumibigat ang usapan,",
+   "s": 37.788,
+   "e": 39.257
+  },
+  {
+   "text": "para sa kanya,",
+   "s": 39.598,
+   "e": 40.323
+  },
+  {
+   "text": "mas ligtas manahimik kaysa magsalita nang mali.",
+   "s": 40.645,
+   "e": 43.084
+  },
+  {
+   "text": "Kaya habang humahabol si Rafael...",
+   "s": 43.606,
+   "e": 45.37
+  },
+  {
+   "text": "lalong lumalayo si Camille.",
+   "s": 45.716,
+   "e": 47.174
+  },
+  {
+   "text": "At habang lumalayo si Camille...",
+   "s": 47.678,
+   "e": 49.19
+  },
+  {
+   "text": "lalong kinakabahan si Rafael.",
+   "s": 49.567,
+   "e": 51.247
+  },
+  {
+   "text": "Dalawang taong parehong takot masaktan.",
+   "s": 51.836,
+   "e": 54.017
+  },
+  {
+   "text": "Magkaiba lang ng paraan kung paano magtago.",
+   "s": 54.55,
+   "e": 56.741
+  },
+  {
+   "text": "Hindi lahat ng tahimik ay hindi na nagmamahal.",
+   "s": 57.222,
+   "e": 59.808
+  },
+  {
+   "text": "At hindi lahat ng nagtatanong ay desperado.",
+   "s": 60.232,
+   "e": 62.627
+  },
+  {
+   "text": "Minsan,",
+   "s": 63.181,
+   "e": 63.709
+  },
+  {
+   "text": "isang simpleng \"Okay ako,",
+   "s": 63.991,
+   "e": 65.591
+  },
+  {
+   "text": "bukas tayo mag-usap\" lang...",
+   "s": 65.805,
+   "e": 67.025
+  },
+  {
+   "text": "sapat na para kumalma ang dalawa.",
+   "s": 67.366,
+   "e": 69.182
+  },
+  {
+   "text": "Ikaw \u2014 si Camille ka ba na nananahimik,",
+   "s": 69.687,
+   "e": 71.908
+  },
+  {
+   "text": "o si Rafael na naghihintay?",
+   "s": 72.225,
+   "e": 73.67
+  },
+  {
+   "text": "Follow ka.",
+   "s": 74.161,
+   "e": 74.735
+  }
+ ]
+}

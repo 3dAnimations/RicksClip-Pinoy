@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="s" width="1800" height="1250"></canvas>
+<script type="module">
+import { rick, WALK_CAST } from './toon.js';
+const c = document.getElementById('s'), g = c.getContext('2d');
+g.fillStyle = '#f3ead8'; g.fillRect(0, 0, 1800, 1250);
+g.fillStyle = '#2b211d'; g.font = '900 38px Arial'; g.textAlign = 'center';
+g.fillText('WALK_CAST REACTIONS — per-character expressions (rick.js face set)', 900, 48);
+const CHARS = ['itguy', 'hr', 'baker', 'detective'];
+const EXPRS = ['neutral', 'grin', 'beam', 'smile', 'shock', 'nervous', 'think', 'laugh'];
+const colW = 1800 / EXPRS.length, rowH = 290, top = 90, scale = 0.36;
+g.font = '800 19px Arial';
+CHARS.forEach((tag, r) => {
+  const ground = top + r * rowH + 235;
+  g.fillStyle = '#7a6552'; g.textAlign = 'left';
+  g.fillText(tag.toUpperCase(), 14, ground - 238);
+  EXPRS.forEach((expr, ci) => {
+    const cx = colW * ci + colW / 2;
+    g.fillStyle = 'rgba(43,33,29,0.10)';
+    g.beginPath(); g.ellipse(cx, ground + 5, 52, 9, 0, 0, 7); g.fill();
+    g.save(); g.translate(cx, ground); g.scale(scale, scale);
+    rick(g, WALK_CAST[tag], { expr, look: 0.2 });
+    g.restore();
+    g.fillStyle = '#2b211d'; g.font = '700 17px Arial'; g.textAlign = 'center';
+    g.fillText(expr, cx, ground + 30);
+  });
+  g.strokeStyle = 'rgba(43,33,29,0.25)'; g.lineWidth = 2;
+  g.beginPath(); g.moveTo(16, ground + 8); g.lineTo(1784, ground + 8); g.stroke();
+  g.fillStyle = '#7a6552'; g.font = '800 19px Arial'; g.textAlign = 'left';
+  g.fillText(tag.toUpperCase(), 14, ground - 238);
+});
+</script></body></html>

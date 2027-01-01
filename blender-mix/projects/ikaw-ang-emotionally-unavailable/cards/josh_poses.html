@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="s" width="900" height="1300"></canvas>
+<script type="module">
+import { drawJosh } from '../../../../characters/josh_brand.js';
+const pose = new URLSearchParams(location.search).get('pose') || 'mic';
+const c = document.getElementById('s'), g = c.getContext('2d');
+g.clearRect(0, 0, 900, 1300);
+g.save(); g.translate(450, 1220); g.scale(1.55, 1.55);
+if (pose === 'mic') drawJosh(g, { R: 'holdUp', propR: 'mic', expr: 'grin', headTilt: 1.5 });
+else if (pose === 'point') drawJosh(g, { R: 'point', L: 'hang', expr: 'smile', headTilt: -1.0 });
+else drawJosh(g, { L: 'hang', R: 'hang', expr: 'smile' });
+g.restore();
+</script></body></html>

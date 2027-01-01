@@ -1,0 +1,521 @@
+{
+ "duration": 114.912625,
+ "frames30": 3447,
+ "source": "silence-align (cost 15.94)",
+ "segments": [
+  [
+   0.0,
+   0.350159
+  ],
+  [
+   0.626145,
+   1.191791
+  ],
+  [
+   1.715147,
+   2.157098
+  ],
+  [
+   2.370363,
+   5.117914
+  ],
+  [
+   5.599683,
+   8.553923
+  ],
+  [
+   8.975193,
+   10.415896
+  ],
+  [
+   10.920726,
+   11.017483
+  ],
+  [
+   11.157982,
+   11.825692
+  ],
+  [
+   12.473628,
+   13.804263
+  ],
+  [
+   14.360816,
+   15.29068
+  ],
+  [
+   15.954036,
+   17.900295
+  ],
+  [
+   18.431837,
+   21.317007
+  ],
+  [
+   22.007574,
+   22.840385
+  ],
+  [
+   23.353515,
+   24.066984
+  ],
+  [
+   24.365533,
+   25.045034
+  ],
+  [
+   25.256599,
+   26.058413
+  ],
+  [
+   26.289592,
+   27.536304
+  ],
+  [
+   28.291247,
+   28.866757
+  ],
+  [
+   29.210884,
+   30.868027
+  ],
+  [
+   31.246735,
+   31.828549
+  ],
+  [
+   32.494082,
+   34.058753
+  ],
+  [
+   34.547143,
+   35.408186
+  ],
+  [
+   35.951655,
+   36.326621
+  ],
+  [
+   36.705351,
+   37.423832
+  ],
+  [
+   37.573016,
+   38.683197
+  ],
+  [
+   39.336553,
+   39.871224
+  ],
+  [
+   40.271542,
+   41.717982
+  ],
+  [
+   41.906349,
+   44.340363
+  ],
+  [
+   44.947506,
+   45.423469
+  ],
+  [
+   45.911156,
+   47.748753
+  ],
+  [
+   48.127551,
+   49.144785
+  ],
+  [
+   49.720862,
+   50.526009
+  ],
+  [
+   51.195556,
+   53.027574
+  ],
+  [
+   53.612812,
+   54.518662
+  ],
+  [
+   55.137234,
+   56.516644
+  ],
+  [
+   57.054399,
+   58.683537
+  ],
+  [
+   59.459932,
+   60.176848
+  ],
+  [
+   60.675896,
+   61.168776
+  ],
+  [
+   61.755669,
+   62.841791
+  ],
+  [
+   63.513719,
+   64.753741
+  ],
+  [
+   65.480748,
+   65.998662
+  ],
+  [
+   66.543537,
+   67.196553
+  ],
+  [
+   67.333855,
+   68.83585
+  ],
+  [
+   69.483719,
+   70.725918
+  ],
+  [
+   71.173515,
+   72.342608
+  ],
+  [
+   72.81644,
+   76.33746
+  ],
+  [
+   76.959955,
+   77.532494
+  ],
+  [
+   78.048526,
+   78.86771
+  ],
+  [
+   79.520839,
+   80.309683
+  ],
+  [
+   80.914694,
+   81.691043
+  ],
+  [
+   82.242358,
+   83.66458
+  ],
+  [
+   84.138254,
+   85.289048
+  ],
+  [
+   85.539841,
+   86.523107
+  ],
+  [
+   86.930816,
+   87.947528
+  ],
+  [
+   88.462041,
+   88.817574
+  ],
+  [
+   89.140227,
+   89.992222
+  ],
+  [
+   90.59263,
+   92.268299
+  ],
+  [
+   92.747143,
+   94.643583
+  ],
+  [
+   94.949932,
+   95.94195
+  ],
+  [
+   96.317551,
+   97.850317
+  ],
+  [
+   98.332404,
+   99.939093
+  ],
+  [
+   100.497778,
+   102.687551
+  ],
+  [
+   103.278685,
+   104.522472
+  ],
+  [
+   105.031066,
+   107.884717
+  ],
+  [
+   108.619569,
+   109.611156
+  ],
+  [
+   110.07381,
+   113.20068
+  ],
+  [
+   113.718209,
+   113.846689
+  ],
+  [
+   113.970317,
+   114.669592
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Hi,",
+   "s": 0.0,
+   "e": 0.35
+  },
+  {
+   "text": "I'm Josh.",
+   "s": 0.626,
+   "e": 1.192
+  },
+  {
+   "text": "Ngayon tatalakayin natin ang mga encanto ng Baclayon.",
+   "s": 1.715,
+   "e": 5.118
+  },
+  {
+   "text": "Kapag tumirik ang tricycle mo sa tapat ng balete sa Baclayon\u2026 at may tumugtog sa hatinggabi\u2026 huwag kang lilingon.",
+   "s": 5.6,
+   "e": 11.017
+  },
+  {
+   "text": "Kapag huminto ang musika \u2014 nakita ka na nila.",
+   "s": 11.158,
+   "e": 15.291
+  },
+  {
+   "text": "Alas-onse singkwenta'y dos ng gabi.",
+   "s": 15.954,
+   "e": 17.9
+  },
+  {
+   "text": "Tatlong kilometro mula sa poblacion ng Baclayon,",
+   "s": 18.432,
+   "e": 21.317
+  },
+  {
+   "text": "Bohol.",
+   "s": 22.008,
+   "e": 22.84
+  },
+  {
+   "text": "Madilim ang daan \u2014 puro niyog,",
+   "s": 23.354,
+   "e": 25.045
+  },
+  {
+   "text": "kawayan, bahay-kubo,",
+   "s": 25.257,
+   "e": 26.058
+  },
+  {
+   "text": "at lumang pader na koral.",
+   "s": 26.29,
+   "e": 27.536
+  },
+  {
+   "text": "Sa kanto,",
+   "s": 28.291,
+   "e": 28.867
+  },
+  {
+   "text": "nakatayo ang higanteng balete \u2014 o dakit.",
+   "s": 29.211,
+   "e": 31.829
+  },
+  {
+   "text": "Tirahan daw ng mga encanto.",
+   "s": 32.494,
+   "e": 34.059
+  },
+  {
+   "text": "Tatlong rule lang:",
+   "s": 34.547,
+   "e": 35.408
+  },
+  {
+   "text": "Una:",
+   "s": 35.952,
+   "e": 36.327
+  },
+  {
+   "text": "\"Tabi-tabi po\" bago umapak sa ugat.",
+   "s": 36.705,
+   "e": 38.683
+  },
+  {
+   "text": "Pangalawa:",
+   "s": 39.337,
+   "e": 39.871
+  },
+  {
+   "text": "huwag pipitasin ang dahon,",
+   "s": 40.272,
+   "e": 41.718
+  },
+  {
+   "text": "at huwag itututok ang ilaw sa loob ng puno.",
+   "s": 41.906,
+   "e": 44.34
+  },
+  {
+   "text": "Pangatlo:",
+   "s": 44.948,
+   "e": 45.423
+  },
+  {
+   "text": "kapag may tugtog o tumawag sa'yo \u2014 huwag hihinto.",
+   "s": 45.911,
+   "e": 49.145
+  },
+  {
+   "text": "Ang huling sumagot?",
+   "s": 49.721,
+   "e": 50.526
+  },
+  {
+   "text": "Natagpuang tulala sa tabi ng daan.",
+   "s": 51.196,
+   "e": 53.028
+  },
+  {
+   "text": "Hindi na nagsalita.",
+   "s": 53.613,
+   "e": 54.519
+  },
+  {
+   "text": "Alas-dose disi-otso.",
+   "s": 55.137,
+   "e": 56.517
+  },
+  {
+   "text": "Namatay ang tricycle ni Jun-Jun.",
+   "s": 57.054,
+   "e": 58.684
+  },
+  {
+   "text": "\"Tabi-tabi po\u2026\" bulong niya.",
+   "s": 59.46,
+   "e": 61.169
+  },
+  {
+   "text": "Tumahimik ang kuliglig.",
+   "s": 61.756,
+   "e": 62.842
+  },
+  {
+   "text": "Tumahimik ang mga aso.",
+   "s": 63.514,
+   "e": 64.754
+  },
+  {
+   "text": "Tapos \u2014 mahinang tugtog mula sa loob ng mga ugat.",
+   "s": 65.481,
+   "e": 68.836
+  },
+  {
+   "text": "Alas-dose trenta'y uno.",
+   "s": 69.484,
+   "e": 70.726
+  },
+  {
+   "text": "Ayaw umandar ng susi.",
+   "s": 71.174,
+   "e": 72.343
+  },
+  {
+   "text": "Isang matangkad na aninong walang mukha ang nakatayo sa pagitan ng baging.",
+   "s": 72.816,
+   "e": 76.337
+  },
+  {
+   "text": "\"Jun-Jun\u2026\" bulong ng hangin.",
+   "s": 76.96,
+   "e": 78.868
+  },
+  {
+   "text": "Hindi siya sumagot.",
+   "s": 79.521,
+   "e": 80.31
+  },
+  {
+   "text": "Hindi lumingon.",
+   "s": 80.915,
+   "e": 81.691
+  },
+  {
+   "text": "Alas-dose kwarenta'y uno.",
+   "s": 82.242,
+   "e": 83.665
+  },
+  {
+   "text": "Umugoy ang mga ugat \u2014 kahit walang hangin.",
+   "s": 84.138,
+   "e": 86.523
+  },
+  {
+   "text": "Lumakas ang tugtog\u2026 tapos biglang tumahimik.",
+   "s": 86.931,
+   "e": 89.992
+  },
+  {
+   "text": "Lumabas ang mga anino sa dilim.",
+   "s": 90.593,
+   "e": 92.268
+  },
+  {
+   "text": "Tumakbo si Jun-Jun pabalik sa poblacion,",
+   "s": 92.747,
+   "e": 94.644
+  },
+  {
+   "text": "hawak ang tsinelas,",
+   "s": 94.95,
+   "e": 95.942
+  },
+  {
+   "text": "habang may yabag sa likod niya.",
+   "s": 96.318,
+   "e": 97.85
+  },
+  {
+   "text": "Alas-singko katorse ng umaga.",
+   "s": 98.332,
+   "e": 99.939
+  },
+  {
+   "text": "Ligtas siya sa tapat ng simbahan ng Baclayon.",
+   "s": 100.498,
+   "e": 102.688
+  },
+  {
+   "text": "Pero pagbuka niya ng kamao \u2014 may sariwang dahon ng balete sa susi ng tricycle.",
+   "s": 103.279,
+   "e": 109.611
+  },
+  {
+   "text": "Kaya sa hatinggabi\u2026 Kapag tumirik ang tricycle mo sa tapat ng balete sa Baclayon\u2026 huwag kang lilingon.",
+   "s": 110.074,
+   "e": 114.67
+  }
+ ]
+}

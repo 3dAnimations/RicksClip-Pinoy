@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "engine": "pure-2d-canvas",
+  "humanHeightUnits": 695,
+  "origin": "ground-center (0,0), up is negative y",
+  "rigKit": "Skill/pinoy-urban-legends/assets/monsters/rig_kit.js",
+  "monsters": [
+    {
+      "slug": "slenderman",
+      "name": "Slender Man",
+      "module": "Skill/pinoy-urban-legends/assets/monsters/slenderman.js",
+      "export": "drawSlenderMan",
+      "heightUnits": 908,
+      "scaleVsHuman": 1.31,
+      "views": [
+        "front",
+        "side",
+        "back",
+        "stalk"
+      ],
+      "poses": [
+        "idle",
+        "stalk",
+        "reach",
+        "loom",
+        "freeze"
+      ],
+      "rimGlowColor": "crimson",
+      "signatureTells": [
+        "Elongated faceless porcelain oval head on a forward-leaning slender neck",
+        "Fitted charcoal-black suit with crimson side piping, notched lapels, white shirt + slim black tie, white cuffs w/ buttons",
+        "Very long arms ending in 5-finger pale claw hands + 8 undulating black tapered Bézier back tentacles"
+      ],
+      "samples": {
+        "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/slenderman_2d_turnaround.png",
+        "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/slenderman_2d_stalk_sheet.png",
+        "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/slenderman_2d_night.png",
+        "motionLoop": "Skill/pinoy-urban-legends/assets/monsters/samples/slenderman_2d_stalk.mp4"
+      },
+      "renderer": "Skill/pinoy-urban-legends/tools/render_slenderman_2d.mjs",
+      "referenceSource": "Josh turnaround sheet (2026-12-26) + ssstik.io_1798293546842.mp4 2D rig analysis",
+      "status": "saved",
+      "dossier": {
+        "itemNo": "#523564",
+        "name": "Slender Man",
+        "objectClass": "KETER",
+        "threatLevel": 4,
+        "photoCaption": "ONE INSTANCE"
+      },
+      "episodeTitle": "Can You Survive One Night in the Forest With the Slender Man?",
+      "environment": "Dark forest — path, clearing, pine treeline at night",
+      "encounter": "The survivor walks the forest path with a flashlight, reaches a clearing, and sees a tall shadow lurking between the trees."
+    },
+    {
+      "slug": "grimreaper",
+      "name": "Grim Reaper",
+      "module": "Skill/pinoy-urban-legends/assets/monsters/grimreaper.js",
+      "export": "drawGrimReaper",
+      "heightUnits": 892,
+      "scaleVsHuman": 1.28,
+      "views": [
+        "front",
+        "side",
+        "back",
+        "stalk"
+      ],
+      "poses": [
+        "idle",
+        "stalk",
+        "slash",
+        "reach",
+        "loom",
+        "freeze"
+      ],
+      "rimGlowColor": "ice-cyan",
+      "signatureTells": [
+        "Towering arched black cowl/hood framing a cracked grinning skull with deep sockets and glowing ice-cyan eyes",
+        "Pleated dark monk-reaper robe with exposed ribcage sternum, iron chain belt with hourglass pendant, draped ribbed bell sleeves, spiked tattered cape, and hovering cold mist",
+        "Twin-bone skeletal forearms + bony hands gripping a massive curved crescent scythe with 3 stacked iron binding collars (two-hand grip on slash)"
+      ],
+      "samples": {
+        "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/grimreaper_2d_turnaround.png",
+        "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/grimreaper_2d_stalk_sheet.png",
+        "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/grimreaper_2d_night.png",
+        "motionLoop": "Skill/pinoy-urban-legends/assets/monsters/samples/grimreaper_2d_stalk.mp4"
+      },
+      "renderer": "Skill/pinoy-urban-legends/tools/render_grimreaper_2d.mjs",
+      "referenceSource": "ssstik.io_1798293546842.mp4 Grim Reaper frames (r_card19s, r_300s, r_340s)",
+      "status": "saved",
+      "dossier": {
+        "itemNo": "#904317",
+        "name": "Grim Reaper",
+        "objectClass": "EUCLID",
+        "threatLevel": 5,
+        "photoCaption": "ONE INSTANCE"
+      },
+      "episodeTitle": "Can You Survive One Night in the Graveyard With the Grim Reaper?",
+      "environment": "Graveyard / cemetery at night — headstones, dead trees, iron gate, crypt",
+      "encounter": "The survivor crosses the graveyard after dark; a hooded figure waits motionless among the stones."
+    },
+    {
+      "slug": "minotaur",
+      "name": "Minotaur",
+      "module": "Skill/pinoy-urban-legends/assets/monsters/minotaur.js",
+      "export": "drawMinotaur",
+      "heightUnits": 890,
+      "scaleVsHuman": 1.28,
+      "views": [
+        "front",
+        "side",
+        "back",
+        "stalk"
+      ],
+      "poses": [
+        "idle",
+        "stalk",
+        "charge",
+        "reach",
+        "loom",
+        "freeze"
+      ],
+      "rimGlowColor": "amber",
+      "signatureTells": [
+        "Long bull muzzle with brass nose ring, ridged ivory horns, layered charcoal mane and ember-orange eyes under a heavy brow",
+        "Digitigrade legs (forward knee, backward hock) ending in cloven hooves, long swaying tail with dark tuft",
+        "Huge muscular arms with leather wrist bracers and big clawed hands; nostril steam when charging"
+      ],
+      "samples": {
+        "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/minotaur_2d_turnaround.png",
+        "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/minotaur_2d_stalk_sheet.png",
+        "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/minotaur_2d_night.png",
+        "motionLoop": "Skill/pinoy-urban-legends/assets/monsters/samples/minotaur_2d_stalk.mp4"
+      },
+      "renderer": "Skill/pinoy-urban-legends/tools/render_minotaur_2d.mjs",
+      "referenceSource": "assets/monsters/references/minotaur_turnaround_ref.png (design), minotaur_video_91s.jpg, minotaur_video_94s.jpg and minotaur_video_101s.jpg (motion)",
+      "status": "saved",
+      "dossier": {
+        "itemNo": "#735102",
+        "name": "Minotaur",
+        "objectClass": "EUCLID",
+        "threatLevel": 4,
+        "photoCaption": "ONE INSTANCE"
+      },
+      "episodeTitle": "Can You Survive One Night in the Labyrinth With the Minotaur?",
+      "environment": "Labyrinth of Crete — ancient stone maze corridors, torch-lit halls, broken columns, sacrificial chamber",
+      "encounter": "The survivor enters the labyrinth by torchlight and sees a tall shadow standing between the columns."
+    },
+    {
+      "slug": "blacklady",
+      "name": "Black Lady",
+      "module": "Skill/pinoy-urban-legends/assets/monsters/blacklady.js",
+      "export": "drawBlackLady",
+      "heightUnits": 862,
+      "scaleVsHuman": 1.24,
+      "views": [
+        "front",
+        "side",
+        "back",
+        "stalk"
+      ],
+      "poses": [
+        "idle",
+        "stalk",
+        "reach",
+        "loom",
+        "freeze"
+      ],
+      "rimGlowColor": "violet",
+      "signatureTells": [
+        "Black bridal gown with a high collar, net yoke, fitted corset, scalloped lace, pleated train and drifting mist",
+        "Pointed embroidered veil, parted black hair, cracked porcelain face, forehead diamond and pinpricks of violet in dark sockets",
+        "Long jointed fingers and hooked nails beside a brass candle lantern"
+      ],
+      "samples": {
+        "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/blacklady_2d_turnaround.png",
+        "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/blacklady_2d_stalk_sheet.png",
+        "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/blacklady_2d_night.png",
+        "motionLoop": "Skill/pinoy-urban-legends/assets/monsters/samples/blacklady_2d_stalk.mp4"
+      },
+      "renderer": "Skill/pinoy-urban-legends/tools/render_blacklady_2d.mjs",
+      "variants": [
+        {
+          "slug": "whitelady",
+          "name": "White Lady",
+          "export": "drawWhiteLady",
+          "costume": "white",
+          "rimGlowColor": "ice-blue",
+          "rendererArgs": [
+            "--white"
+          ],
+          "samples": {
+            "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/whitelady_2d_turnaround.png",
+            "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/whitelady_2d_stalk_sheet.png",
+            "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/whitelady_2d_night.png",
+            "motionLoop": "Skill/pinoy-urban-legends/assets/monsters/samples/whitelady_2d_stalk.mp4"
+          }
+        }
+      ],
+      "referenceSource": "Josh turnaround reference image (2026-12-28, saved assets/monsters/references/blacklady_turnaround_ref.png)",
+      "status": "saved",
+      "dossier": {
+        "itemNo": "#611884",
+        "name": "Black Lady",
+        "objectClass": "EUCLID",
+        "threatLevel": 4,
+        "photoCaption": "ONE INSTANCE"
+      },
+      "episodeTitle": "Can You Survive One Night in the Abandoned Mansion With the Black Lady?",
+      "environment": "Abandoned mansion at night — grand hall, staircase, tall moonlit windows, dusty ballroom",
+      "encounter": "The survivor enters the abandoned mansion with a flashlight and meets her waiting at the top of the grand staircase."
+    },
+    {
+      "slug": "balete_lady",
+      "name": "White Lady of Balete Drive",
+      "module": "Skill/pinoy-urban-legends/assets/monsters/balete_lady.js",
+      "export": "drawBaleteLady",
+      "heightUnits": 862,
+      "scaleVsHuman": 1.24,
+      "views": [
+        "front",
+        "side",
+        "back",
+        "stalk"
+      ],
+      "poses": [
+        "idle",
+        "stalk",
+        "reach",
+        "loom",
+        "freeze"
+      ],
+      "rimGlowColor": "cool blue",
+      "signatureTells": [
+        "Sheer lace veil over long black hair, smoky sockets and pale eyes",
+        "Ivory Filipiniana with butterfly sleeves, split overskirt, embroidered hem and a gold rosary",
+        "Bare blue-gray forearms and long, empty five-fingered hands"
+      ],
+      "samples": {
+        "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/balete_lady_2d_turnaround.png",
+        "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/balete_lady_2d_stalk_sheet.png",
+        "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/balete_lady_2d_night.png",
+        "motionLoop": "Skill/pinoy-urban-legends/assets/monsters/samples/balete_lady_2d_stalk.mp4"
+      },
+      "renderer": "Skill/pinoy-urban-legends/tools/render_balete_lady_2d.mjs",
+      "referenceSource": "Skill/pinoy-urban-legends/assets/monsters/references/balete_lady_turnaround_ref.png",
+      "status": "saved",
+      "environment": "Rainy Balete Drive in New Manila, Quezon City. Waiting shed, balete canopy and taxi interior.",
+      "encounter": "A woman bows her head at a waiting shed. After the driver passes her, her eyes appear in the rearview mirror."
+    },
+    {
+      "slug": "elsilbon",
+      "name": "El Silbón",
+      "module": "Skill/pinoy-urban-legends/assets/monsters/elsilbon.js",
+      "export": "drawElSilbon",
+      "heightUnits": 1048,
+      "scaleVsHuman": 1.51,
+      "views": [
+        "front",
+        "side",
+        "back",
+        "stalk"
+      ],
+      "poses": [
+        "idle",
+        "stalk",
+        "reach",
+        "loom",
+        "freeze",
+        "whistle"
+      ],
+      "rimGlowColor": "pale mint",
+      "signatureTells": [
+        "Wide woven straw hat with a dark band over straight dark hair, sunken luminous eyes and a skeletal face",
+        "Torn warm-ivory shirt, rope cord belt, torn umber trousers, skeletal hands and bare feet",
+        "Patched ochre sack slung on the right shoulder with ribs and loose bones visible above and through its sides"
+      ],
+      "samples": {
+        "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/elsilbon_turnaround.png",
+        "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/elsilbon_motion.png",
+        "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/elsilbon_night.png"
+      },
+      "referenceSource": "Josh turnaround reference image (2026-12-30, saved assets/monsters/references/elsilbon_turnaround_ref.png)",
+      "status": "saved",
+      "dossier": {
+        "itemNo": "#482759",
+        "name": "El Silbón",
+        "objectClass": "EUCLID",
+        "threatLevel": 4,
+        "photoCaption": "ONE INSTANCE"
+      },
+      "episodeTitle": "Can You Survive One Night With El Silbón?",
+      "environment": "Venezuelan and Colombian Llanos at night — flooded savanna, lone trees, fence posts, farmhouse porch and door",
+      "encounter": "The traveler hears a distant whistle across the flooded field, feels El Silbón's breath at his ear, then reaches the porch as the sack of bones starts counting."
+    },
+    {
+      "slug": "encanto",
+      "name": "Encanto ng Baclayon",
+      "module": "Skill/pinoy-urban-legends/assets/monsters/encanto.js",
+      "export": "drawEncanto",
+      "heightUnits": 960,
+      "scaleVsHuman": 1.38,
+      "views": [
+        "front",
+        "side",
+        "back",
+        "stalk"
+      ],
+      "poses": [
+        "idle",
+        "stalk",
+        "reach",
+        "loom",
+        "freeze"
+      ],
+      "rimGlowColor": "moonlit cyan-mint",
+      "signatureTells": [
+        "Gnarled balete (dakit) root-antler crown draped with swaying aerial vines and tiny fig leaves",
+        "Smooth elongated porcelain-bark faceless mask with subtle vertical crack and pinprick mint eyes in active horror poses",
+        "Moss-sashed dark bark torso, tattered root-shroud skirt, glowing heart-root fissure, drooping baging tendrils, and elongated claw hands"
+      ],
+      "samples": {
+        "turnaround": "Skill/pinoy-urban-legends/assets/monsters/samples/encanto_2d_turnaround.png",
+        "motionSheet": "Skill/pinoy-urban-legends/assets/monsters/samples/encanto_2d_stalk_sheet.png",
+        "nightScene": "Skill/pinoy-urban-legends/assets/monsters/samples/encanto_2d_night.png",
+        "motionLoop": "Skill/pinoy-urban-legends/assets/monsters/samples/encanto_2d_stalk.mp4"
+      },
+      "renderer": "Skill/pinoy-urban-legends/tools/render_encanto_2d.mjs",
+      "referenceSource": "Original Canvas2D design approved by Josh (2026-12-30), inspired by Boholano balete/dakit folklore (Putong 1965)",
+      "status": "saved",
+      "episodeTitle": "Kakayanin Mo Bang Makaligtas sa Balete ng Baclayon?",
+      "environment": "Baclayon, Bohol provincial road at night — giant balete (dakit) strangler fig with aerial root curtains, coconut palms, kawayan bamboo fence, bahay-kubo, coral-stone wall, and Baclayon church plaza at dawn",
+      "encounter": "A tricycle stalls beside the giant balete ~3 km outside poblacion; eerie music drifts from inside the aerial roots, then stops dead as tall faceless shadows emerge."
+    }
+  ]
+}

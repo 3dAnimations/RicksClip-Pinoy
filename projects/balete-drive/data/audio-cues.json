@@ -1,0 +1,769 @@
+{
+  "voice": "combined-corrected.mp3",
+  "words": 298,
+  "sampleRate": 48000,
+  "channels": 2,
+  "duration": 123.6,
+  "frames30": 3708,
+  "music": "ominous_horror_story_ambient.mp3",
+  "musicLoopCrossfade": [
+    84,
+    90
+  ],
+  "loudness": {
+    "LUFS": -14.0,
+    "dBTP": -1.8,
+    "LRA": 2.9
+  },
+  "dialogueOverBedsDbBeforeMastering": {
+    "full": 12.21,
+    "whisper": 12.81,
+    "eyes": 8.02,
+    "music_only": 18.19
+  },
+  "cueCount": 106,
+  "cues": [
+    {
+      "t": 0.25,
+      "frame": 8,
+      "name": "distant motorbike",
+      "duration": 2.5,
+      "rms": -44.2
+    },
+    {
+      "t": 3.15,
+      "frame": 94,
+      "name": "map approach",
+      "duration": 1.6,
+      "rms": -37.5
+    },
+    {
+      "t": 5.35,
+      "frame": 160,
+      "name": "map focus",
+      "duration": 1.4,
+      "rms": -44.4
+    },
+    {
+      "t": 6.75,
+      "frame": 202,
+      "name": "map pin",
+      "duration": 0.5,
+      "rms": -38.8
+    },
+    {
+      "t": 7.78,
+      "frame": 233,
+      "name": "through cloud",
+      "duration": 0.7,
+      "rms": -39.1
+    },
+    {
+      "t": 11.91,
+      "frame": 357,
+      "name": "mirror intake",
+      "duration": 1.42,
+      "rms": -42.5
+    },
+    {
+      "t": 13.0,
+      "frame": 390,
+      "name": "storm approaching",
+      "duration": 8.0,
+      "rms": -39.9
+    },
+    {
+      "t": 13.33,
+      "frame": 400,
+      "name": "mirror sting",
+      "duration": 1.75,
+      "rms": -38.5
+    },
+    {
+      "t": 13.33,
+      "frame": 400,
+      "name": "mirror glint",
+      "duration": 0.5,
+      "rms": -43.1
+    },
+    {
+      "t": 14.62,
+      "frame": 439,
+      "name": "behind the seat",
+      "duration": 2.26,
+      "rms": -42.3
+    },
+    {
+      "t": 17.0,
+      "frame": 510,
+      "name": "clock 11:55 PM",
+      "duration": 1.442,
+      "rms": -46.6
+    },
+    {
+      "t": 19.65,
+      "frame": 590,
+      "name": "taxi passing",
+      "duration": 3.1,
+      "rms": -42.7
+    },
+    {
+      "t": 24.3,
+      "frame": 729,
+      "name": "mansion hinge",
+      "duration": 4.88,
+      "rms": -43.4
+    },
+    {
+      "t": 27.82,
+      "frame": 835,
+      "name": "sconce sparks",
+      "duration": 0.19,
+      "rms": -44.8
+    },
+    {
+      "t": 28.73,
+      "frame": 862,
+      "name": "veil under the tree",
+      "duration": 6.0,
+      "rms": -41.1
+    },
+    {
+      "t": 36.3,
+      "frame": 1089,
+      "name": "rule lead",
+      "duration": 0.5,
+      "rms": -45.1
+    },
+    {
+      "t": 36.8,
+      "frame": 1104,
+      "name": "rule 1",
+      "duration": 0.7,
+      "rms": -38.0
+    },
+    {
+      "t": 39.89,
+      "frame": 1197,
+      "name": "rule lead",
+      "duration": 0.5,
+      "rms": -45.1
+    },
+    {
+      "t": 40.39,
+      "frame": 1212,
+      "name": "rule 2",
+      "duration": 0.7,
+      "rms": -37.8
+    },
+    {
+      "t": 41.81,
+      "frame": 1254,
+      "name": "unseen passenger",
+      "duration": 0.5,
+      "rms": -40.0
+    },
+    {
+      "t": 44.95,
+      "frame": 1348,
+      "name": "rule lead",
+      "duration": 0.5,
+      "rms": -45.1
+    },
+    {
+      "t": 45.45,
+      "frame": 1364,
+      "name": "rule 3",
+      "duration": 0.7,
+      "rms": -38.1
+    },
+    {
+      "t": 48.8,
+      "frame": 1464,
+      "name": "abandoned cab",
+      "duration": 5.0,
+      "rms": -38.2
+    },
+    {
+      "t": 52.3,
+      "frame": 1569,
+      "name": "gate rattle",
+      "duration": 1.15,
+      "rms": -41.7
+    },
+    {
+      "t": 54.4,
+      "frame": 1632,
+      "name": "cab door",
+      "duration": 0.5,
+      "rms": -35.7
+    },
+    {
+      "t": 54.45,
+      "frame": 1634,
+      "name": "engine idle",
+      "duration": 30.7,
+      "rms": -41.3
+    },
+    {
+      "t": 54.514,
+      "frame": 1635,
+      "name": "clock 12:14 AM",
+      "duration": 1.442,
+      "rms": -46.6
+    },
+    {
+      "t": 58.8,
+      "frame": 1764,
+      "name": "wiper reversal",
+      "duration": 0.5,
+      "rms": -38.4
+    },
+    {
+      "t": 59.48,
+      "frame": 1784,
+      "name": "wiper reversal",
+      "duration": 0.5,
+      "rms": -38.5
+    },
+    {
+      "t": 60.16,
+      "frame": 1805,
+      "name": "wiper reversal",
+      "duration": 0.5,
+      "rms": -38.3
+    },
+    {
+      "t": 60.84,
+      "frame": 1825,
+      "name": "wiper reversal",
+      "duration": 0.5,
+      "rms": -34.3
+    },
+    {
+      "t": 61.52,
+      "frame": 1846,
+      "name": "wiper reversal",
+      "duration": 0.5,
+      "rms": -39.1
+    },
+    {
+      "t": 61.83,
+      "frame": 1855,
+      "name": "passing the shed",
+      "duration": 0.9,
+      "rms": -44.4
+    },
+    {
+      "t": 61.9,
+      "frame": 1857,
+      "name": "waiting passenger",
+      "duration": 6.0,
+      "rms": -42.6
+    },
+    {
+      "t": 70.2,
+      "frame": 2106,
+      "name": "air vent",
+      "duration": 1.12,
+      "rms": -41.7
+    },
+    {
+      "t": 71.829,
+      "frame": 2155,
+      "name": "rear window",
+      "duration": 1.48,
+      "rms": -37.0
+    },
+    {
+      "t": 73.9,
+      "frame": 2217,
+      "name": "rear latch tension",
+      "duration": 2.36,
+      "rms": -42.1
+    },
+    {
+      "t": 73.939,
+      "frame": 2218,
+      "name": "clock 12:27 AM",
+      "duration": 1.442,
+      "rms": -46.6
+    },
+    {
+      "t": 76.444,
+      "frame": 2293,
+      "name": "central lock",
+      "duration": 0.1,
+      "rms": -34.9
+    },
+    {
+      "t": 76.456,
+      "frame": 2294,
+      "name": "latch thump",
+      "duration": 0.5,
+      "rms": -35.0
+    },
+    {
+      "t": 76.476,
+      "frame": 2294,
+      "name": "lock resonance",
+      "duration": 0.8,
+      "rms": -41.3
+    },
+    {
+      "t": 76.94,
+      "frame": 2308,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -41.8
+    },
+    {
+      "t": 77.833,
+      "frame": 2335,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -41.0
+    },
+    {
+      "t": 78.701,
+      "frame": 2361,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -40.3
+    },
+    {
+      "t": 78.899,
+      "frame": 2367,
+      "name": "suspension drops",
+      "duration": 0.94,
+      "rms": -36.6
+    },
+    {
+      "t": 78.98,
+      "frame": 2369,
+      "name": "seat spring",
+      "duration": 1.15,
+      "rms": -41.1
+    },
+    {
+      "t": 79.544,
+      "frame": 2386,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -39.6
+    },
+    {
+      "t": 80.309,
+      "frame": 2409,
+      "name": "meter tick",
+      "duration": 0.1,
+      "rms": -35.0
+    },
+    {
+      "t": 80.362,
+      "frame": 2411,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -38.9
+    },
+    {
+      "t": 80.669,
+      "frame": 2420,
+      "name": "meter tick",
+      "duration": 0.1,
+      "rms": -35.0
+    },
+    {
+      "t": 81.009,
+      "frame": 2430,
+      "name": "meter tick",
+      "duration": 0.1,
+      "rms": -35.0
+    },
+    {
+      "t": 81.158,
+      "frame": 2435,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -38.2
+    },
+    {
+      "t": 81.229,
+      "frame": 2437,
+      "name": "meter tick",
+      "duration": 0.1,
+      "rms": -35.0
+    },
+    {
+      "t": 81.229,
+      "frame": 2437,
+      "name": "fare display",
+      "duration": 0.106,
+      "rms": -37.8
+    },
+    {
+      "t": 81.93,
+      "frame": 2458,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -37.6
+    },
+    {
+      "t": 82.681,
+      "frame": 2480,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -40.5
+    },
+    {
+      "t": 83.41,
+      "frame": 2502,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -43.6
+    },
+    {
+      "t": 84.128,
+      "frame": 2524,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -46.8
+    },
+    {
+      "t": 84.32,
+      "frame": 2530,
+      "name": "breath at neck",
+      "duration": 3.71,
+      "rms": -45.5
+    },
+    {
+      "t": 84.841,
+      "frame": 2545,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -49.8
+    },
+    {
+      "t": 85.55,
+      "frame": 2566,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -50.5
+    },
+    {
+      "t": 86.254,
+      "frame": 2588,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -50.5
+    },
+    {
+      "t": 86.351,
+      "frame": 2591,
+      "name": "whisper reflection",
+      "duration": 2.221,
+      "rms": -51.3
+    },
+    {
+      "t": 86.955,
+      "frame": 2609,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -50.5
+    },
+    {
+      "t": 87.651,
+      "frame": 2630,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -50.5
+    },
+    {
+      "t": 88.049,
+      "frame": 2641,
+      "name": "mirror tension",
+      "duration": 7.37,
+      "rms": -37.6
+    },
+    {
+      "t": 88.239,
+      "frame": 2647,
+      "name": "clock 12:43 AM",
+      "duration": 1.442,
+      "rms": -46.6
+    },
+    {
+      "t": 88.343,
+      "frame": 2650,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -49.3
+    },
+    {
+      "t": 89.023,
+      "frame": 2671,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -46.8
+    },
+    {
+      "t": 89.684,
+      "frame": 2691,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -44.4
+    },
+    {
+      "t": 90.069,
+      "frame": 2702,
+      "name": "streetlight short",
+      "duration": 0.09,
+      "rms": -34.8
+    },
+    {
+      "t": 90.219,
+      "frame": 2707,
+      "name": "streetlight short",
+      "duration": 0.09,
+      "rms": -36.0
+    },
+    {
+      "t": 90.326,
+      "frame": 2710,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -42.0
+    },
+    {
+      "t": 90.66,
+      "frame": 2720,
+      "name": "streetlight short",
+      "duration": 0.09,
+      "rms": -35.8
+    },
+    {
+      "t": 90.95,
+      "frame": 2728,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -39.7
+    },
+    {
+      "t": 91.555,
+      "frame": 2747,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -39.1
+    },
+    {
+      "t": 92.144,
+      "frame": 2764,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -38.7
+    },
+    {
+      "t": 92.715,
+      "frame": 2781,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -38.2
+    },
+    {
+      "t": 93.271,
+      "frame": 2798,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -37.8
+    },
+    {
+      "t": 93.81,
+      "frame": 2814,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -37.4
+    },
+    {
+      "t": 94.334,
+      "frame": 2830,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -37.0
+    },
+    {
+      "t": 94.729,
+      "frame": 2842,
+      "name": "veil moves",
+      "duration": 0.57,
+      "rms": -42.0
+    },
+    {
+      "t": 94.843,
+      "frame": 2845,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -36.7
+    },
+    {
+      "t": 95.338,
+      "frame": 2860,
+      "name": "heartbeat",
+      "duration": 0.573,
+      "rms": -36.5
+    },
+    {
+      "t": 95.699,
+      "frame": 2871,
+      "name": "eyes open",
+      "duration": 2.0,
+      "rms": -37.1
+    },
+    {
+      "t": 95.699,
+      "frame": 2871,
+      "name": "glass resonance",
+      "duration": 0.5,
+      "rms": -40.1
+    },
+    {
+      "t": 95.729,
+      "frame": 2872,
+      "name": "body resonance",
+      "duration": 1.6,
+      "rms": -36.6
+    },
+    {
+      "t": 98.139,
+      "frame": 2944,
+      "name": "central lock",
+      "duration": 0.1,
+      "rms": -34.6
+    },
+    {
+      "t": 98.151,
+      "frame": 2945,
+      "name": "latch thump",
+      "duration": 0.5,
+      "rms": -35.2
+    },
+    {
+      "t": 98.171,
+      "frame": 2945,
+      "name": "lock resonance",
+      "duration": 0.8,
+      "rms": -41.1
+    },
+    {
+      "t": 99.709,
+      "frame": 2991,
+      "name": "steering grip",
+      "duration": 0.36,
+      "rms": -40.4
+    },
+    {
+      "t": 100.34,
+      "frame": 3010,
+      "name": "last thunder",
+      "duration": 2.87,
+      "rms": -36.8
+    },
+    {
+      "t": 100.67,
+      "frame": 3020,
+      "name": "acceleration",
+      "duration": 2.49,
+      "rms": -30.3
+    },
+    {
+      "t": 100.74,
+      "frame": 3022,
+      "name": "tire spray",
+      "duration": 1.7,
+      "rms": -35.4
+    },
+    {
+      "t": 103.01,
+      "frame": 3090,
+      "name": "dawn birds",
+      "duration": 7.98,
+      "rms": -50.4
+    },
+    {
+      "t": 103.079,
+      "frame": 3092,
+      "name": "clock 5:08 AM",
+      "duration": 1.442,
+      "rms": -46.6
+    },
+    {
+      "t": 103.1,
+      "frame": 3093,
+      "name": "gas station hum",
+      "duration": 4.5,
+      "rms": -46.8
+    },
+    {
+      "t": 107.489,
+      "frame": 3225,
+      "name": "flashlight switch",
+      "duration": 0.1,
+      "rms": -37.0
+    },
+    {
+      "t": 109.0,
+      "frame": 3270,
+      "name": "stain on glass",
+      "duration": 6.0,
+      "rms": -44.1
+    },
+    {
+      "t": 109.669,
+      "frame": 3290,
+      "name": "wipe glass",
+      "duration": 0.96,
+      "rms": -48.0
+    },
+    {
+      "t": 111.299,
+      "frame": 3339,
+      "name": "handprint",
+      "duration": 0.25,
+      "rms": -39.3
+    },
+    {
+      "t": 114.399,
+      "frame": 3432,
+      "name": "lace glint",
+      "duration": 0.5,
+      "rms": -44.1
+    },
+    {
+      "t": 116.5,
+      "frame": 3495,
+      "name": "warning reprise",
+      "duration": 5.1,
+      "rms": -46.8
+    },
+    {
+      "t": 121.339,
+      "frame": 3640,
+      "name": "mirror intake",
+      "duration": 1.42,
+      "rms": -42.5
+    },
+    {
+      "t": 122.759,
+      "frame": 3683,
+      "name": "mirror sting",
+      "duration": 0.841,
+      "rms": -35.4
+    },
+    {
+      "t": 122.759,
+      "frame": 3683,
+      "name": "mirror glint",
+      "duration": 0.5,
+      "rms": -43.1
+    }
+  ]
+}

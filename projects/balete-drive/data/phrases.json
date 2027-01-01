@@ -1,0 +1,650 @@
+{
+ "audio": "combined-corrected.mp3",
+ "duration": 123.585306,
+ "frames30": 3708,
+ "source": "Manually marked audio, local waveform refinement",
+ "segments": [
+  [
+   0.058,
+   0.425
+  ],
+  [
+   0.615,
+   1.26
+  ],
+  [
+   1.635,
+   4.96
+  ],
+  [
+   5.37,
+   6.63
+  ],
+  [
+   6.75,
+   7.44
+  ],
+  [
+   7.92,
+   11.5
+  ],
+  [
+   11.98,
+   13.71
+  ],
+  [
+   14.18,
+   15.1
+  ],
+  [
+   15.61,
+   16.45
+  ],
+  [
+   17.0,
+   19.07
+  ],
+  [
+   19.62,
+   23.83
+  ],
+  [
+   24.33,
+   25.84
+  ],
+  [
+   26.17,
+   27.47
+  ],
+  [
+   27.66,
+   29.49
+  ],
+  [
+   29.96,
+   31.66
+  ],
+  [
+   31.85,
+   35.04
+  ],
+  [
+   35.53,
+   36.33
+  ],
+  [
+   36.8,
+   37.17
+  ],
+  [
+   37.47,
+   39.94
+  ],
+  [
+   40.39,
+   40.93
+  ],
+  [
+   41.21,
+   42.36
+  ],
+  [
+   42.59,
+   43.7
+  ],
+  [
+   43.86,
+   45.03
+  ],
+  [
+   45.45,
+   45.98
+  ],
+  [
+   46.3,
+   48.37
+  ],
+  [
+   48.83,
+   50.21
+  ],
+  [
+   50.66,
+   52.56
+  ],
+  [
+   53.13,
+   54.22
+  ],
+  [
+   54.514,
+   56.049
+  ],
+  [
+   56.609,
+   58.089
+  ],
+  [
+   58.699,
+   59.669
+  ],
+  [
+   60.039,
+   61.389
+  ],
+  [
+   61.859,
+   63.049
+  ],
+  [
+   63.369,
+   64.689
+  ],
+  [
+   65.139,
+   65.819
+  ],
+  [
+   66.219,
+   67.429
+  ],
+  [
+   67.899,
+   69.089
+  ],
+  [
+   69.599,
+   71.379
+  ],
+  [
+   71.669,
+   73.529
+  ],
+  [
+   73.939,
+   75.429
+  ],
+  [
+   75.779,
+   77.284
+  ],
+  [
+   77.519,
+   78.644
+  ],
+  [
+   78.899,
+   79.869
+  ],
+  [
+   80.309,
+   81.629
+  ],
+  [
+   82.049,
+   83.319
+  ],
+  [
+   83.859,
+   85.639
+  ],
+  [
+   86.259,
+   86.599
+  ],
+  [
+   87.079,
+   87.769
+  ],
+  [
+   88.239,
+   89.689
+  ],
+  [
+   90.069,
+   91.469
+  ],
+  [
+   91.879,
+   93.859
+  ],
+  [
+   94.259,
+   97.019
+  ],
+  [
+   97.499,
+   98.429
+  ],
+  [
+   98.689,
+   100.319
+  ],
+  [
+   100.549,
+   102.469
+  ],
+  [
+   103.079,
+   104.509
+  ],
+  [
+   105.059,
+   107.019
+  ],
+  [
+   107.489,
+   108.399
+  ],
+  [
+   108.989,
+   110.229
+  ],
+  [
+   110.779,
+   112.549
+  ],
+  [
+   113.079,
+   114.899
+  ],
+  [
+   115.319,
+   116.379
+  ],
+  [
+   116.789,
+   120.679
+  ],
+  [
+   121.209,
+   123.309
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Hi,",
+   "part": 1,
+   "s": 0.058,
+   "e": 0.425
+  },
+  {
+   "text": "I'm Josh.",
+   "part": 1,
+   "s": 0.615,
+   "e": 1.26
+  },
+  {
+   "text": "Ngayon tatalakayin natin ang White Lady ng Balete Drive —",
+   "part": 1,
+   "s": 1.635,
+   "e": 4.96
+  },
+  {
+   "text": "dito sa New Manila,",
+   "part": 1,
+   "s": 5.37,
+   "e": 6.63
+  },
+  {
+   "text": "Quezon City.",
+   "part": 1,
+   "s": 6.75,
+   "e": 7.44
+  },
+  {
+   "text": "Kapag may pumara sa'yong naka-puti sa Balete Drive paglampas ng hatinggabi…",
+   "part": 1,
+   "s": 7.92,
+   "e": 11.5
+  },
+  {
+   "text": "huwag mong titingnan ang rearview mirror.",
+   "part": 1,
+   "s": 11.98,
+   "e": 13.71
+  },
+  {
+   "text": "Kapag nakatingin ka —",
+   "part": 1,
+   "s": 14.18,
+   "e": 15.1
+  },
+  {
+   "text": "nakasakay na siya.",
+   "part": 1,
+   "s": 15.61,
+   "e": 16.45
+  },
+  {
+   "text": "Alas-onse singkwenta'y singko ng gabi.",
+   "part": 1,
+   "s": 17.0,
+   "e": 19.07
+  },
+  {
+   "text": "Makitid at madilim ang kalsada sa pagitan ng E. Rodriguez at N. Domingo.",
+   "part": 1,
+   "s": 19.62,
+   "e": 23.83
+  },
+  {
+   "text": "Malalaking puno ng balete,",
+   "part": 1,
+   "s": 24.33,
+   "e": 25.84
+  },
+  {
+   "text": "lumang gate ng mansyon,",
+   "part": 1,
+   "s": 26.17,
+   "e": 27.47
+  },
+  {
+   "text": "at kumikislap na poste ng ilaw.",
+   "part": 1,
+   "s": 27.66,
+   "e": 29.49
+  },
+  {
+   "text": "Mula pa noong 1950s,",
+   "part": 1,
+   "s": 29.96,
+   "e": 31.66
+  },
+  {
+   "text": "kinukuwento na ng mga taxi driver ang babaeng naka-puti rito.",
+   "part": 1,
+   "s": 31.85,
+   "e": 35.04
+  },
+  {
+   "text": "Tatlong rule lang:",
+   "part": 1,
+   "s": 35.53,
+   "e": 36.33
+  },
+  {
+   "text": "Una:",
+   "part": 1,
+   "s": 36.8,
+   "e": 37.17
+  },
+  {
+   "text": "huwag kang hihinto sa tapat ng malalaking balete.",
+   "part": 1,
+   "s": 37.47,
+   "e": 39.94
+  },
+  {
+   "text": "Pangalawa:",
+   "part": 1,
+   "s": 40.39,
+   "e": 40.93
+  },
+  {
+   "text": "kung may biglang sumakay —",
+   "part": 1,
+   "s": 41.21,
+   "e": 42.36
+  },
+  {
+   "text": "diretso lang ang tingin;",
+   "part": 1,
+   "s": 42.59,
+   "e": 43.7
+  },
+  {
+   "text": "huwag sa rearview mirror.",
+   "part": 1,
+   "s": 43.86,
+   "e": 45.03
+  },
+  {
+   "text": "Pangatlo:",
+   "part": 1,
+   "s": 45.45,
+   "e": 45.98
+  },
+  {
+   "text": "huwag mong tatanungin kung saan siya bababa.",
+   "part": 1,
+   "s": 46.3,
+   "e": 48.37
+  },
+  {
+   "text": "Ang huling driver na lumingon?",
+   "part": 1,
+   "s": 48.83,
+   "e": 50.21
+  },
+  {
+   "text": "Natagpuang nakasandal ang taxi sa gate —",
+   "part": 1,
+   "s": 50.66,
+   "e": 52.56
+  },
+  {
+   "text": "walang laman ang loob.",
+   "part": 1,
+   "s": 53.13,
+   "e": 54.22
+  },
+  {
+   "text": "Alas-dose katorse.",
+   "part": 2,
+   "s": 54.514,
+   "e": 56.049
+  },
+  {
+   "text": "Night shift ni Mang Kardo.",
+   "part": 2,
+   "s": 56.609,
+   "e": 58.089
+  },
+  {
+   "text": "Malakas ang ulan,",
+   "part": 2,
+   "s": 58.699,
+   "e": 59.669
+  },
+  {
+   "text": "kumikiskis ang wiper.",
+   "part": 2,
+   "s": 60.039,
+   "e": 61.389
+  },
+  {
+   "text": "Sa kanto ng balete,",
+   "part": 2,
+   "s": 61.859,
+   "e": 63.049
+  },
+  {
+   "text": "may babaeng naka-puti.",
+   "part": 2,
+   "s": 63.369,
+   "e": 64.689
+  },
+  {
+   "text": "Nakayuko.",
+   "part": 2,
+   "s": 65.139,
+   "e": 65.819
+  },
+  {
+   "text": "Hindi gumagalaw.",
+   "part": 2,
+   "s": 66.219,
+   "e": 67.429
+  },
+  {
+   "text": "Hindi siya huminto…",
+   "part": 2,
+   "s": 67.899,
+   "e": 69.089
+  },
+  {
+   "text": "pero biglang lumamig ang aircon.",
+   "part": 2,
+   "s": 69.599,
+   "e": 71.379
+  },
+  {
+   "text": "At dumilim ang salamin sa likod.",
+   "part": 2,
+   "s": 71.669,
+   "e": 73.529
+  },
+  {
+   "text": "Alas-dose bente-siyete.",
+   "part": 2,
+   "s": 73.939,
+   "e": 75.429
+  },
+  {
+   "text": "Kumalabog ang lock sa likuran —",
+   "part": 2,
+   "s": 75.779,
+   "e": 77.284
+  },
+  {
+   "text": "kahit walang pumindot.",
+   "part": 2,
+   "s": 77.519,
+   "e": 78.644
+  },
+  {
+   "text": "Bumigat ang taxi.",
+   "part": 3,
+   "s": 78.899,
+   "e": 79.869
+  },
+  {
+   "text": "Tumakbo nang mag-isa ang metro.",
+   "part": 3,
+   "s": 80.309,
+   "e": 81.629
+  },
+  {
+   "text": "Hindi niya sinilip ang salamin.",
+   "part": 3,
+   "s": 82.049,
+   "e": 83.319
+  },
+  {
+   "text": "Pero may mahinang tinig sa batok niya:",
+   "part": 3,
+   "s": 83.859,
+   "e": 85.639
+  },
+  {
+   "text": "\"Kuya…",
+   "part": 3,
+   "s": 86.259,
+   "e": 86.599
+  },
+  {
+   "text": "sa dulo lang.\"",
+   "part": 3,
+   "s": 87.079,
+   "e": 87.769
+  },
+  {
+   "text": "Alas-dose kwarenta'y tres.",
+   "part": 3,
+   "s": 88.239,
+   "e": 89.689
+  },
+  {
+   "text": "Kumislap ang ilaw sa poste.",
+   "part": 3,
+   "s": 90.069,
+   "e": 91.469
+  },
+  {
+   "text": "Napatingin si Mang Kardo sa rearview mirror —",
+   "part": 3,
+   "s": 91.879,
+   "e": 93.859
+  },
+  {
+   "text": "may basang belo at maputlang mata sa likod ng upuan niya.",
+   "part": 3,
+   "s": 94.259,
+   "e": 97.019
+  },
+  {
+   "text": "Pinindot niya ang lock,",
+   "part": 3,
+   "s": 97.499,
+   "e": 98.429
+  },
+  {
+   "text": "hinawakan nang mahigpit ang manibela,",
+   "part": 3,
+   "s": 98.689,
+   "e": 100.319
+  },
+  {
+   "text": "at humarurot palabas ng N. Domingo.",
+   "part": 3,
+   "s": 100.549,
+   "e": 102.469
+  },
+  {
+   "text": "Alas-singko otso ng umaga.",
+   "part": 3,
+   "s": 103.079,
+   "e": 104.509
+  },
+  {
+   "text": "Huminto siya sa maliwanag na gasolinahan.",
+   "part": 3,
+   "s": 105.059,
+   "e": 107.019
+  },
+  {
+   "text": "Walang tao sa likod.",
+   "part": 3,
+   "s": 107.489,
+   "e": 108.399
+  },
+  {
+   "text": "Pero sa loob ng salamin…",
+   "part": 3,
+   "s": 108.989,
+   "e": 110.229
+  },
+  {
+   "text": "may basang bakat ng limang daliri —",
+   "part": 3,
+   "s": 110.779,
+   "e": 112.549
+  },
+  {
+   "text": "at isang hibla ng puting lace.",
+   "part": 3,
+   "s": 113.079,
+   "e": 114.899
+  },
+  {
+   "text": "Kaya sa hatinggabi…",
+   "part": 3,
+   "s": 115.319,
+   "e": 116.379
+  },
+  {
+   "text": "Kapag may pumara sa'yong naka-puti sa Balete Drive paglampas ng hatinggabi…",
+   "part": 3,
+   "s": 116.789,
+   "e": 120.679
+  },
+  {
+   "text": "huwag mong titingnan ang rearview mirror.",
+   "part": 3,
+   "s": 121.209,
+   "e": 123.309
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="s" width="1800" height="1250"></canvas>
+<script type="module">
+import { rick, drawJosh } from './toon.js';
+import { CAST } from '../mahal-mo-pa-ba-siya_cast.js';
+const c = document.getElementById('s'), g = c.getContext('2d');
+g.fillStyle = '#f3ead8'; g.fillRect(0, 0, 1800, 1250);
+g.fillStyle = '#2b211d'; g.font = '900 40px Arial'; g.textAlign = 'center';
+g.fillText('MAHAL MO PA BA SIYA O NASANAY KA LANG NA NANDIYAN SIYA? — CAST SHEET', 900, 48);
+g.font = '700 23px Arial'; g.fillStyle = '#7a6552';
+g.fillText('ricks-clip · Josh LOCKED narrator (narration ONLY) + 100% NEW story cast · Stage 1 samples, for Josh approval', 900, 82);
+const ROWS = [
+  { label: 'MAIN POSE', items: [
+    ['josh', null], ['bea', { expr: 'nervous', R: 'holdUp', propR: 'phone', look: 0.5 }],
+    ['ram', { expr: 'grin', R: 'wave' }], ['rhea', { expr: 'beam', R: 'wave' }],
+  ]},
+  { label: 'ALT EXPRESSION / BEAT', items: [
+    ['josh', 'mic'], ['bea', { expr: 'smile', L: 'hang', R: 'hang' }],
+    ['ram', { expr: 'stern', L: 'cross', R: 'cross' }], ['rhea', { expr: 'laugh', R: 'point' }],
+  ]},
+];
+const NAMES = { josh: 'JOSH — locked narrator', bea: 'BEA — lead', ram: 'RAM — ex (flashback)', rhea: 'RHEA — kaibigan' };
+const colW = 450, ground1 = 560, ground2 = 1120, scale = 0.62;
+ROWS.forEach((row, ri) => {
+  const ground = ri === 0 ? ground1 : ground2;
+  g.fillStyle = '#7a6552'; g.font = '900 22px Arial'; g.textAlign = 'left';
+  g.fillText(row.label, 24, ground - 440);
+  row.items.forEach(([key, opts], i) => {
+    const cx = colW * i + colW / 2;
+    g.fillStyle = 'rgba(43,33,29,0.10)';
+    g.beginPath(); g.ellipse(cx, ground + 6, 92, 14, 0, 0, 7); g.fill();
+    g.save(); g.translate(cx, ground); g.scale(scale, scale);
+    if (key === 'josh') {
+      if (opts === 'mic') drawJosh(g, { R: 'holdUp', propR: 'mic', expr: 'grin', headTilt: 1.5 });
+      else drawJosh(g, { L: 'wave', R: 'hang', expr: 'grin', headTilt: -2.2 });
+    } else rick(g, CAST[key], opts);
+    g.restore();
+    g.fillStyle = '#2b211d'; g.font = '900 27px Arial'; g.textAlign = 'center';
+    g.fillText(NAMES[key], cx, ground + 48);
+    g.font = '700 20px Arial'; g.fillStyle = '#7a6552';
+    g.fillText(key === 'josh' ? (opts === 'mic' ? 'mic pose' : 'wave intro') : opts.expr + (opts.propR ? ' + ' + opts.propR : ''), cx, ground + 76);
+  });
+  g.strokeStyle = 'rgba(43,33,29,0.25)'; g.lineWidth = 3;
+  g.beginPath(); g.moveTo(16, ground + 10); g.lineTo(1784, ground + 10); g.stroke();
+});
+window.ready = true;
+</script></body></html>

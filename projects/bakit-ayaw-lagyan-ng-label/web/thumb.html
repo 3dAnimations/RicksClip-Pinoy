@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Lilita One";src:url("./fonts/LilitaOne.ttf") format("truetype");font-weight:400;font-style:normal;}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head>
+<body><canvas id="t" width="1080" height="1920"></canvas>
+<script type="module">
+import { rick } from './toon.js';
+import { CAST } from '../bakit-ayaw-lagyan-ng-label_cast.js';
+
+const c = document.getElementById('t'), g = c.getContext('2d');
+const W = 1080, H = 1920;
+
+const bg = new Image();
+await new Promise((res, rej) => {
+  bg.onload = res; bg.onerror = rej; bg.src = './bg/bg_s3_convenience_night.jpg';
+});
+
+// Slight zoom crop of our Neon Midnight Manila 7-TWENTY rainy store plate
+const s = Math.max(W / bg.naturalWidth, H / bg.naturalHeight) * 1.12;
+const dw = bg.naturalWidth * s, dh = bg.naturalHeight * s;
+g.drawImage(bg, (W - dw) / 2, (H - dh) / 2 - 40, dw, dh);
+
+// Punchy cyan + coral Neon Midnight Manila rim glow behind Sofia
+g.save();
+const wash = g.createLinearGradient(0, 0, 0, H);
+wash.addColorStop(0, 'rgba(12, 20, 46, 0.25)');
+wash.addColorStop(0.55, 'rgba(10, 30, 52, 0.14)');
+wash.addColorStop(1, 'rgba(10, 12, 24, 0.58)');
+g.fillStyle = wash; g.fillRect(0, 0, W, H);
+g.globalCompositeOperation = 'screen';
+const rg1 = g.createRadialGradient(140, 420, 40, 260, 560, 680);
+rg1.addColorStop(0, 'rgba(56, 232, 255, 0.36)'); rg1.addColorStop(1, 'rgba(0,0,0,0)');
+g.fillStyle = rg1; g.fillRect(0, 0, W, H);
+const rg2 = g.createRadialGradient(940, 520, 40, 820, 640, 620);
+rg2.addColorStop(0, 'rgba(255, 77, 121, 0.34)'); rg2.addColorStop(1, 'rgba(0,0,0,0)');
+g.fillStyle = rg2; g.fillRect(0, 0, W, H);
+g.restore();
+
+// Diagonal neon rain streaks
+g.save();
+g.strokeStyle = 'rgba(170, 240, 255, 0.30)';
+g.lineWidth = 3;
+for (let i = 0; i < 42; i++) {
+  const rx = ((i * 73) % 1160) - 40;
+  const ry = (i * 137) % 1920;
+  const len = 64 + (i % 4) * 28;
+  g.beginPath(); g.moveTo(rx, ry); g.lineTo(rx - 14, ry + len); g.stroke();
+}
+g.restore();
+
+// Big floating "SEEN · 11:42 PM" badge upper-right (diegetic hook clue!)
+if (document.fonts && document.fonts.ready) await document.fonts.ready;
+try { const f = new FontFace('Lilita One', 'url(./fonts/LilitaOne.ttf)'); await f.load(); document.fonts.add(f); } catch {}
+
+// Wait to draw badge AFTER Sofia so it pops cleanly in front of the background
+// BIG shocked Sofia dominating the frame (Isa Ka Bang AVOIDANT? composition!)
+g.save();
+g.translate(485, 1800);
+g.scale(2.22, 2.22);
+rick(g, CAST.sofia, { expr: 'shock', L: 'hang', R: 'holdUp', propR: 'phone', look: 0.18, headTilt: -4 });
+g.restore();
+
+// Tilted neon "SEEN · 11:42 PM" Messenger pill upper-right (100% clear of face & bun!)
+g.save();
+g.translate(825, 215);
+g.rotate(0.09);
+g.shadowColor = 'rgba(255, 77, 121, 0.55)'; g.shadowBlur = 24;
+g.fillStyle = '#0c1220';
+g.fillRect(-162 + 8, -36 + 9, 324, 72);
+g.fillStyle = '#ff4d79';
+g.fillRect(-162, -36, 324, 72);
+g.shadowColor = 'transparent';
+g.lineWidth = 6; g.strokeStyle = '#0c0d16'; g.strokeRect(-162, -36, 324, 72);
+g.fillStyle = '#ffffff'; g.font = '400 32px "Lilita One", sans-serif';
+g.textAlign = 'center'; g.textBaseline = 'middle';
+g.fillText('SEEN · 11:42 PM', 0, 2);
+g.restore();
+
+window.ready = true;
+</script></body></html>

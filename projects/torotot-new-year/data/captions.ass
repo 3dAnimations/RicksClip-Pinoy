@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Meme,Lilita One,128,&H00FFFFFF,&H00FFFFFF,&H00261C29,&H70000000,0,0,0,0,100,100,0,0,1,10,2,5,30,30,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.46,Meme,unknown,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}…rotot…
+Dialogue: 0,0:00:01.70,0:00:02.06,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Unsa’y…
+Dialogue: 0,0:00:02.06,0:00:02.30,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}unsa
+Dialogue: 0,0:00:02.30,0:00:02.36,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}to
+Dialogue: 0,0:00:02.36,0:00:02.53,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}iyang
+Dialogue: 0,0:00:02.53,0:00:02.80,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}gi-post,
+Dialogue: 0,0:00:02.80,0:00:03.00,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ma?
+Dialogue: 0,0:00:04.40,0:00:04.83,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Sure
+Dialogue: 0,0:00:04.83,0:00:05.00,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}ka…
+Dialogue: 0,0:00:05.00,0:00:05.26,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}asa
+Dialogue: 0,0:00:05.26,0:00:05.53,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}to?
+Dialogue: 0,0:00:06.33,0:00:06.46,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ang
+Dialogue: 0,0:00:06.46,0:00:06.66,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}iyang
+Dialogue: 0,0:00:06.66,0:00:07.13,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}gi-post,
+Dialogue: 0,0:00:07.13,0:00:07.33,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Dong,
+Dialogue: 0,0:00:07.33,0:00:07.56,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}oh.
+Dialogue: 0,0:00:07.63,0:00:07.83,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ma,
+Dialogue: 0,0:00:07.83,0:00:08.16,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}suko
+Dialogue: 0,0:00:08.16,0:00:08.40,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}kaayo
+Dialogue: 0,0:00:08.40,0:00:08.63,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}iyang
+Dialogue: 0,0:00:08.63,0:00:09.00,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}ate.
+Dialogue: 0,0:00:09.73,0:00:10.40,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}I-sure
+Dialogue: 0,0:00:10.40,0:00:10.76,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}jud
+Dialogue: 0,0:00:10.76,0:00:11.00,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}nga
+Dialogue: 0,0:00:11.00,0:00:11.56,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}torotot
+Dialogue: 0,0:00:11.56,0:00:11.83,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}ra’y
+Dialogue: 0,0:00:11.83,0:00:12.50,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}um-umon
+Dialogue: 0,0:00:12.50,0:00:12.73,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}sa
+Dialogue: 0,0:00:12.73,0:00:13.00,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}New
+Dialogue: 0,0:00:13.00,0:00:13.33,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Year.
+Dialogue: 0,0:00:13.33,0:00:13.40,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Oo.
+Dialogue: 0,0:00:13.40,0:00:13.76,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Unsa’y
+Dialogue: 0,0:00:13.76,0:00:14.26,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}iyaha?
+Dialogue: 0,0:00:14.26,0:00:14.66,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Dili
+Dialogue: 0,0:00:14.66,0:00:14.83,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}ko
+Dialogue: 0,0:00:14.83,0:00:15.33,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}sure!
+Dialogue: 0,0:00:15.33,0:00:15.56,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:15.56,0:00:15.76,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:16.06,0:00:16.20,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:16.20,0:00:16.36,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:16.36,0:00:16.56,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:16.56,0:00:16.76,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:16.76,0:00:16.93,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:17.13,0:00:17.33,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Unsa
+Dialogue: 0,0:00:17.33,0:00:17.50,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}diay
+Dialogue: 0,0:00:17.50,0:00:17.60,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}na
+Dialogue: 0,0:00:17.60,0:00:17.83,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}imong
+Dialogue: 0,0:00:17.83,0:00:18.33,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}um-umon?
+Dialogue: 0,0:00:18.33,0:00:18.56,Meme,laugh,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Ha!
+Dialogue: 0,0:00:19.00,0:00:19.13,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Oo,
+Dialogue: 0,0:00:19.13,0:00:19.30,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}asa
+Dialogue: 0,0:00:19.30,0:00:19.56,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}to?
+Dialogue: 0,0:00:19.86,0:00:20.06,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Di
+Dialogue: 0,0:00:20.06,0:00:20.23,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}ko
+Dialogue: 0,0:00:20.23,0:00:20.76,Meme,mama,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}sure.
+Dialogue: 0,0:00:21.36,0:00:21.46,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Hala!
+Dialogue: 0,0:00:21.46,0:00:21.73,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Unsa
+Dialogue: 0,0:00:21.73,0:00:21.83,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}diay,
+Dialogue: 0,0:00:21.83,0:00:22.03,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}bi?
+Dialogue: 0,0:00:22.90,0:00:23.06,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Hoy,
+Dialogue: 0,0:00:23.06,0:00:23.40,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}unsa?
+Dialogue: 0,0:00:24.30,0:00:24.56,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Kit!
+Dialogue: 0,0:00:25.20,0:00:25.60,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Suko
+Dialogue: 0,0:00:25.60,0:00:25.63,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}imong
+Dialogue: 0,0:00:25.63,0:00:25.96,Meme,dong,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}Unsa?
+Dialogue: 0,0:00:25.96,0:00:26.33,Meme,ate,0,0,0,,{\pos(540,1664)\fscx89\fscy89\t(0,78,\fscx100\fscy100)}ate!

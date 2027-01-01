@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import * as T from './toon.js';
+import { CAST } from '../gulay-naka-wheelchair_cast.js';
+import { drawPilangWheelchair, drawTupperware } from './wheelchair_rig.js';
+
+const c = document.getElementById('c'), g = c.getContext('2d');
+const W = 1080, H = 1920;
+
+const img = new Image();
+img.src = '../review/bg_beach_plate.jpg';
+await new Promise((res, rej) => { img.onload = res; img.onerror = rej; });
+const sc = Math.max(W / img.naturalWidth, H / img.naturalHeight);
+const dw = img.naturalWidth * sc, dh = img.naturalHeight * sc;
+g.drawImage(img, (W - dw) / 2, (H - dh) / 2, dw, dh);
+
+// Warm tropical daylight polish (soft clouds + warm golden sunbeam over muted sky)
+g.save();
+const skyGlow = g.createLinearGradient(0, 0, 0, 760);
+skyGlow.addColorStop(0, 'rgba(64, 158, 232, 0.34)');
+skyGlow.addColorStop(0.55, 'rgba(130, 204, 245, 0.16)');
+skyGlow.addColorStop(1, 'rgba(255, 224, 168, 0)');
+g.fillStyle = skyGlow; g.fillRect(0, 0, W, 760);
+// Soft blurred cartoon clouds blending naturally into the Blender sky
+const drawCloud = (cx, cy, cs) => {
+  g.save(); g.translate(cx, cy); g.scale(cs, cs);
+  g.filter = 'blur(7px)';
+  g.fillStyle = 'rgba(255, 248, 238, 0.44)';
+  g.beginPath();
+  g.ellipse(0, 0, 86, 26, 0, 0, Math.PI * 2);
+  g.ellipse(-44, -14, 46, 26, 0, 0, Math.PI * 2);
+  g.ellipse(24, -22, 54, 32, 0, 0, Math.PI * 2);
+  g.ellipse(66, -4, 38, 20, 0, 0, Math.PI * 2);
+  g.fill();
+  g.restore();
+};
+drawCloud(210, 290, 1.35);
+drawCloud(820, 210, 1.12);
+drawCloud(610, 420, 0.85);
+// Subtle warm golden sun flare upper-left
+g.globalCompositeOperation = 'screen';
+const sun = g.createRadialGradient(140, 180, 20, 160, 220, 620);
+sun.addColorStop(0, 'rgba(255, 236, 178, 0.38)');
+sun.addColorStop(1, 'rgba(255, 220, 140, 0)');
+g.fillStyle = sun; g.fillRect(0, 0, W, H);
+g.restore();
+
+function shadow(x, y, rx, ry, a = 0.32) {
+  const gr = g.createRadialGradient(x, y, 4, x, y, rx);
+  gr.addColorStop(0, `rgba(28,19,10,${a})`); gr.addColorStop(1, 'rgba(28,19,10,0)');
+  g.save(); g.translate(x, y); g.scale(1, ry / rx); g.translate(-x, -y);
+  g.fillStyle = gr; g.beginPath(); g.arc(x, y, rx, 0, Math.PI * 2); g.fill(); g.restore();
+}
+
+// Unified beach ground line = y=1515!
+// ---------- LEFT: Berto holding up his labeled Tupperware + laughing/pointing ----------
+const BX = 265, BY = 1515;
+shadow(BX + 14, BY + 6, 155, 38, 0.34);
+g.save();
+g.translate(BX, BY);
+g.scale(1.16, 1.16);
+T.rick(g, CAST.berto, { expr: 'laugh', L: 'holdUp', R: 'point', look: 0.55, headTilt: 3 });
+// Iconic see-through Pinoy Tupperware clearly gripped RIGHT IN his raised left hand!
+drawTupperware(g, -118, -448, 0.96, -0.07);
+// Gripping dark cartoon hand wrapped cleanly along the bottom rim (clear of "GULAY" label!)
+g.fillStyle = '#2b1f1c';
+g.beginPath(); g.arc(-100, -404, 12, 0, Math.PI * 2); g.fill();
+g.restore();
+
+// ---------- RIGHT: Donya Pilang properly seated in 3/4 chrome wheelchair (facing LEFT!) ----------
+const WX = 735, WY = 1518;
+// Grounded wheel contact shadows (big rear wheel, far rear wheel, front casters)
+shadow(WX + 82, WY + 4, 128, 30, 0.36);
+shadow(WX + 134, WY - 8, 100, 24, 0.24);
+shadow(WX - 130, WY + 4, 58, 18, 0.30);
+shadow(WX - 74, WY - 4, 42, 14, 0.20);
+g.save();
+g.translate(WX, WY);
+g.scale(1.06, 1.06);
+drawPilangWheelchair(g, { wheelRot: 0.22, bob: 0, headTilt: -3, blink: 0, look: -0.35, sparkle: true });
+g.restore();
+
+// Soft warm beach sunlight integration tint across lower sand edge
+const vig = g.createRadialGradient(W * 0.5, H * 0.52, H * 0.26, W * 0.5, H * 0.5, H * 0.72);
+vig.addColorStop(0, 'rgba(0,0,0,0)');
+vig.addColorStop(1, 'rgba(20,16,12,0.20)');
+g.fillStyle = vig; g.fillRect(0, 0, W, H);
+
+window.ready = true;
+</script></body></html>

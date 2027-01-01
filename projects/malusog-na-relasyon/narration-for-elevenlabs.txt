@@ -1,0 +1,32 @@
+VOICE: Kuya Pedro Penduko – Gentle Storyteller (fil male) — voice ID DxICOrDlizHfox9uSCDm
+SETTINGS: Stability 45% · Similarity 80% · Style Exaggeration 20% (speaker boost on)
+Generate ONE take of everything below (if the web UI caps one generation, do it per scene/line and save each MP3 — send all files).
+Download as MP3 and drop the file here / save to Vids/malusog-na-relasyon-narration.mp3, then tell me the path.
+
+----- COPY FROM HERE -----
+
+Hi, I'm Josh.
+Napansin mo ba na minsan, kapag maayos naman ang relasyon mo, parang may kulang?
+Walang away. Walang selosan. Walang habulan.
+Pero bakit parang nakababagot?
+Kapag galing ka sa mapanakit na relasyon, maaaring nasanay ka sa kawalan ng kasiguraduhan.
+Minsan, malambing siya. Minsan, malamig. Minsan, mahal na mahal ka. Minsan, para bang hindi ka niya kilala.
+At dahil hindi mo alam kung kailan ka niya muling bibigyan ng atensyon, lagi kang naghihintay.
+May konsepto sa sikolohiya na tinatawag na pabagu-bagong pagbibigay ng gantimpala.
+Nangyayari ito kapag ang isang gantimpala o atensyon ay ibinibigay nang hindi tiyak o hindi palagian.
+Halimbawa, hindi mo alam kung kailan siya magiging malambing. Kaya inaabangan mo ang bawat mensahe, atensyon, at pagbabago ng kaniyang kilos.
+Kapag paulit-ulit itong nangyari, maaari mong masanay na iugnay ang pagmamahal sa kaba, paghihintay, at matinding emosyon.
+Kaya kapag nakatagpo ka ng taong palaging nandiyan, marunong rumespeto, at handang umunawa...
+Parang wala kang hinahabol.
+Wala kang kailangang patunayan. Hindi mo kailangang mag-isip nang sobra kung mahal ka pa ba niya.
+At dahil hindi ka sanay sa ganitong kapayapaan, maaari mong mapagkamalang pagkabagot ang seguridad.
+Pero tandaan mo...
+Hindi lahat ng matinding emosyon ay pagmamahal. At hindi lahat ng tahimik na relasyon ay nakababagot.
+Ang malusog na relasyon ay hindi nangangahulugang wala nang kilig, saya, o pagsubok.
+Ang ibig sabihin nito, hindi mo kailangang masaktan para maramdaman na mahal ka.
+Minsan, hindi nakababagot ang pagmamahal na payapa.
+Hindi ka lang sanay na mahalin nang hindi ka nasasaktan.
+Huwag mong isipin na wala nang pagmamahal dahil wala nang kaguluhan.
+Minsan, ang kapayapaan mismo ang uri ng pagmamahal na matagal mo nang kailangan.
+
+----- END -----

@@ -1,0 +1,375 @@
+{
+ "duration": 93.727313,
+ "frames30": 2812,
+ "source": "silence-align (cost 3.05)",
+ "segments": [
+  [
+   0.0,
+   0.364671
+  ],
+  [
+   0.653401,
+   1.216871
+  ],
+  [
+   1.843084,
+   4.123424
+  ],
+  [
+   4.60483,
+   6.617506
+  ],
+  [
+   6.845215,
+   8.049637
+  ],
+  [
+   8.381859,
+   9.827098
+  ],
+  [
+   10.396939,
+   11.634036
+  ],
+  [
+   11.812789,
+   14.991655
+  ],
+  [
+   15.588753,
+   16.773107
+  ],
+  [
+   17.442766,
+   18.291565
+  ],
+  [
+   18.660249,
+   20.458413
+  ],
+  [
+   21.060567,
+   23.681451
+  ],
+  [
+   24.228844,
+   27.172268
+  ],
+  [
+   27.602063,
+   29.59585
+  ],
+  [
+   29.997234,
+   31.354195
+  ],
+  [
+   31.922993,
+   33.431474
+  ],
+  [
+   33.843311,
+   36.581587
+  ],
+  [
+   37.199456,
+   38.53805
+  ],
+  [
+   39.053401,
+   40.464762
+  ],
+  [
+   40.982041,
+   41.86771
+  ],
+  [
+   42.438776,
+   43.314785
+  ],
+  [
+   43.694082,
+   46.814558
+  ],
+  [
+   47.374036,
+   48.930635
+  ],
+  [
+   49.281633,
+   51.299002
+  ],
+  [
+   51.896599,
+   53.012018
+  ],
+  [
+   53.564467,
+   54.651202
+  ],
+  [
+   55.255079,
+   56.014127
+  ],
+  [
+   56.336304,
+   57.677234
+  ],
+  [
+   57.883605,
+   60.475283
+  ],
+  [
+   61.034059,
+   61.887687
+  ],
+  [
+   62.112494,
+   64.496372
+  ],
+  [
+   64.777211,
+   66.993719
+  ],
+  [
+   67.444762,
+   68.602971
+  ],
+  [
+   68.748571,
+   70.362336
+  ],
+  [
+   70.862517,
+   71.410136
+  ],
+  [
+   71.67576,
+   73.88619
+  ],
+  [
+   74.432063,
+   76.351837
+  ],
+  [
+   76.791156,
+   77.393243
+  ],
+  [
+   77.65059,
+   79.288594
+  ],
+  [
+   79.47381,
+   81.81161
+  ],
+  [
+   82.272902,
+   85.241338
+  ],
+  [
+   85.762517,
+   86.140703
+  ],
+  [
+   86.484762,
+   89.787256
+  ],
+  [
+   90.345986,
+   93.511497
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Hi,",
+   "s": 0.0,
+   "e": 0.365
+  },
+  {
+   "text": "I'm Josh.",
+   "s": 0.653,
+   "e": 1.217
+  },
+  {
+   "text": "Natanggap si Bea sa trabaho ngayong umaga.",
+   "s": 1.843,
+   "e": 4.123
+  },
+  {
+   "text": "Pero ang unang hinanap ng daliri niya ay hindi ang pamilya niya,",
+   "s": 4.605,
+   "e": 8.05
+  },
+  {
+   "text": "o ang matalik niyang kaibigan.",
+   "s": 8.382,
+   "e": 9.827
+  },
+  {
+   "text": "Ang unang hinanap niya ay ang pangalan ng ex niyang tatlong buwan nang hiwalay sa kanya.",
+   "s": 10.397,
+   "e": 14.992
+  },
+  {
+   "text": "At doon siya natigilan.",
+   "s": 15.589,
+   "e": 16.773
+  },
+  {
+   "text": "Kasi minsan,",
+   "s": 17.443,
+   "e": 18.292
+  },
+  {
+   "text": "hindi ang tao ang namimiss natin.",
+   "s": 18.66,
+   "e": 20.458
+  },
+  {
+   "text": "Namimiss natin ang nakasanayan nating nandiyan siya.",
+   "s": 21.061,
+   "e": 23.681
+  },
+  {
+   "text": "Siya ang una mong kinukuwentuhan pag may magandang nangyari sa iyo.",
+   "s": 24.229,
+   "e": 27.172
+  },
+  {
+   "text": "At siya rin ang huling kausap mo gabi-gabi,",
+   "s": 27.602,
+   "e": 29.596
+  },
+  {
+   "text": "sa loob ng maraming buwan.",
+   "s": 29.997,
+   "e": 31.354
+  },
+  {
+   "text": "Kaya kahit alam mong tapos na,",
+   "s": 31.923,
+   "e": 33.431
+  },
+  {
+   "text": "ang kamay mo pa rin ang unang naghahanap sa pangalan niya.",
+   "s": 33.843,
+   "e": 36.582
+  },
+  {
+   "text": "Pero tanongin mo ang sarili mo:",
+   "s": 37.199,
+   "e": 38.538
+  },
+  {
+   "text": "kung mawala ang routine na iyon,",
+   "s": 39.053,
+   "e": 40.465
+  },
+  {
+   "text": "may matitira pa ba?",
+   "s": 40.982,
+   "e": 41.868
+  },
+  {
+   "text": "Ang pagmamahal,",
+   "s": 42.439,
+   "e": 43.315
+  },
+  {
+   "text": "pinipili mo pa rin siya kahit hindi na siya ang nakasanayan mo.",
+   "s": 43.694,
+   "e": 46.815
+  },
+  {
+   "text": "Ang pananabik sa nakasanayan,",
+   "s": 47.374,
+   "e": 48.931
+  },
+  {
+   "text": "umuuwi lang sa ginhawa ng pamilyar.",
+   "s": 49.282,
+   "e": 51.299
+  },
+  {
+   "text": "Nasanay lang ba ako...",
+   "s": 51.897,
+   "e": 53.012
+  },
+  {
+   "text": "o mahal ko pa talaga siya?",
+   "s": 53.564,
+   "e": 54.651
+  },
+  {
+   "text": "At minsan,",
+   "s": 55.255,
+   "e": 56.014
+  },
+  {
+   "text": "hindi mo malalaman ang sagot hangga't hindi mo sinusubukang hindi siya tawagan.",
+   "s": 56.336,
+   "e": 60.475
+  },
+  {
+   "text": "Sa psychology,",
+   "s": 61.034,
+   "e": 61.888
+  },
+  {
+   "text": "ang utak natin ay kumakapit sa nakasanayan,",
+   "s": 62.112,
+   "e": 64.496
+  },
+  {
+   "text": "kahit hindi na ito ang tama para sa atin.",
+   "s": 64.777,
+   "e": 66.994
+  },
+  {
+   "text": "Kaya ang pangungulila ay hindi palaging pagmamahal.",
+   "s": 67.445,
+   "e": 70.362
+  },
+  {
+   "text": "Minsan,",
+   "s": 70.863,
+   "e": 71.41
+  },
+  {
+   "text": "iyon lang ang routine na iniwan niya sa buhay mo.",
+   "s": 71.676,
+   "e": 73.886
+  },
+  {
+   "text": "Ang tanong ay hindi kung namimiss mo siya.",
+   "s": 74.432,
+   "e": 76.352
+  },
+  {
+   "text": "Ang tanong ay kung pipiliin mo pa rin siya kahit wala na ang araw-araw na ginhawa.",
+   "s": 76.791,
+   "e": 81.812
+  },
+  {
+   "text": "Binura ni Bea ang hindi pa niya naipadadalang mensahe.",
+   "s": 82.273,
+   "e": 85.241
+  },
+  {
+   "text": "Sa halip,",
+   "s": 85.763,
+   "e": 86.141
+  },
+  {
+   "text": "tinawagan niya ang kaibigan niyang matagal na niyang hindi nakakausap.",
+   "s": 86.485,
+   "e": 89.787
+  },
+  {
+   "text": "Sino ang una mong gustong sabihan kapag may magandang nangyari sa iyo?",
+   "s": 90.346,
+   "e": 93.511
+  }
+ ]
+}

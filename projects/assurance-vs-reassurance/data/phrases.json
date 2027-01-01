@@ -1,0 +1,422 @@
+{
+ "duration": 95.320813,
+ "frames30": 2860,
+ "source": "silence-align (cost 7.28)",
+ "segments": [
+  [
+   0.0,
+   0.378277
+  ],
+  [
+   0.637256,
+   1.21381
+  ],
+  [
+   1.909955,
+   3.211565
+  ],
+  [
+   3.527075,
+   4.851361
+  ],
+  [
+   5.498549,
+   6.229887
+  ],
+  [
+   6.687166,
+   8.590408
+  ],
+  [
+   8.873741,
+   9.917823
+  ],
+  [
+   10.684671,
+   12.26195
+  ],
+  [
+   12.633628,
+   13.776667
+  ],
+  [
+   14.122857,
+   15.151655
+  ],
+  [
+   15.807234,
+   16.396349
+  ],
+  [
+   16.80127,
+   18.184807
+  ],
+  [
+   18.310816,
+   19.354762
+  ],
+  [
+   19.909456,
+   20.68093
+  ],
+  [
+   21.012744,
+   25.711361
+  ],
+  [
+   26.266667,
+   27.70195
+  ],
+  [
+   28.050998,
+   30.657347
+  ],
+  [
+   30.99449,
+   31.791406
+  ],
+  [
+   32.43619,
+   33.149728
+  ],
+  [
+   33.547574,
+   36.087234
+  ],
+  [
+   36.584104,
+   38.727778
+  ],
+  [
+   38.995125,
+   39.895057
+  ],
+  [
+   40.080499,
+   41.354853
+  ],
+  [
+   41.972766,
+   42.475873
+  ],
+  [
+   42.879093,
+   44.000272
+  ],
+  [
+   44.565079,
+   44.868821
+  ],
+  [
+   45.401179,
+   46.20449
+  ],
+  [
+   46.850975,
+   47.579637
+  ],
+  [
+   47.958277,
+   49.031111
+  ],
+  [
+   49.689342,
+   50.36932
+  ],
+  [
+   50.718322,
+   52.563401
+  ],
+  [
+   52.923651,
+   54.020975
+  ],
+  [
+   54.586961,
+   55.392313
+  ],
+  [
+   55.702494,
+   58.538141
+  ],
+  [
+   59.092812,
+   61.340952
+  ],
+  [
+   61.597732,
+   63.236508
+  ],
+  [
+   63.655964,
+   64.563787
+  ],
+  [
+   64.775079,
+   66.640839
+  ],
+  [
+   67.110726,
+   67.829252
+  ],
+  [
+   68.183175,
+   71.219478
+  ],
+  [
+   71.377166,
+   72.35458
+  ],
+  [
+   72.914399,
+   74.003605
+  ],
+  [
+   74.343492,
+   75.048776
+  ],
+  [
+   75.337234,
+   77.166848
+  ],
+  [
+   77.695488,
+   80.10195
+  ],
+  [
+   80.443175,
+   82.842812
+  ],
+  [
+   83.342177,
+   85.519592
+  ],
+  [
+   85.959977,
+   87.588571
+  ],
+  [
+   87.789909,
+   89.845011
+  ],
+  [
+   90.421474,
+   91.135488
+  ],
+  [
+   91.600975,
+   93.207392
+  ],
+  [
+   93.739751,
+   95.017574
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Hi,",
+   "s": 0.0,
+   "e": 0.378
+  },
+  {
+   "text": "I'm Josh.",
+   "s": 0.637,
+   "e": 1.214
+  },
+  {
+   "text": "Alam mo ba yung feeling na mahal ka naman ng isang tao\u2026 pero minsan,",
+   "s": 1.91,
+   "e": 4.851
+  },
+  {
+   "text": "hindi mo pa rin maiwasang magtanong kung mahal ka pa ba talaga niya?",
+   "s": 5.499,
+   "e": 9.918
+  },
+  {
+   "text": "At kapag humingi ka ng assurance,",
+   "s": 10.685,
+   "e": 12.262
+  },
+  {
+   "text": "sasabihin pa sa'yo na\u2026 ang needy mo naman.",
+   "s": 12.634,
+   "e": 15.152
+  },
+  {
+   "text": "Pero alam mo,",
+   "s": 15.807,
+   "e": 16.396
+  },
+  {
+   "text": "magkaiba ang assurance at reassurance.",
+   "s": 16.801,
+   "e": 19.355
+  },
+  {
+   "text": "Ang assurance,",
+   "s": 19.909,
+   "e": 20.681
+  },
+  {
+   "text": "ito yung mga pangako at actions na nagbibigay sa'yo ng confidence na mahal ka ng isang tao.",
+   "s": 21.013,
+   "e": 25.711
+  },
+  {
+   "text": "Samantalang ang reassurance,",
+   "s": 26.267,
+   "e": 27.702
+  },
+  {
+   "text": "ito yung pagpaparamdam ulit na kahit may doubts ka,",
+   "s": 28.051,
+   "e": 30.657
+  },
+  {
+   "text": "nandiyan pa rin siya.",
+   "s": 30.994,
+   "e": 31.791
+  },
+  {
+   "text": "Kasi minsan,",
+   "s": 32.436,
+   "e": 33.15
+  },
+  {
+   "text": "hindi naman talaga natin kailangan ng grand gestures.",
+   "s": 33.548,
+   "e": 36.087
+  },
+  {
+   "text": "Hindi natin kailangan ng mamahaling regalo,",
+   "s": 36.584,
+   "e": 38.728
+  },
+  {
+   "text": "surprise dates,",
+   "s": 38.995,
+   "e": 39.895
+  },
+  {
+   "text": "o mahahabang messages.",
+   "s": 40.08,
+   "e": 41.355
+  },
+  {
+   "text": "Minsan,",
+   "s": 41.973,
+   "e": 42.476
+  },
+  {
+   "text": "sapat na yung simpleng\u2026 \"Love,",
+   "s": 42.879,
+   "e": 44.0
+  },
+  {
+   "text": "okay lang ba tayo?\"",
+   "s": 44.565,
+   "e": 46.204
+  },
+  {
+   "text": "\"Oo naman.",
+   "s": 46.851,
+   "e": 47.58
+  },
+  {
+   "text": "Mahal na mahal kita.\"",
+   "s": 47.958,
+   "e": 49.031
+  },
+  {
+   "text": "Simple lang,",
+   "s": 49.689,
+   "e": 50.369
+  },
+  {
+   "text": "pero para sa taong maraming iniisip,",
+   "s": 50.718,
+   "e": 52.563
+  },
+  {
+   "text": "malaking bagay na yun.",
+   "s": 52.924,
+   "e": 54.021
+  },
+  {
+   "text": "Sa psychology,",
+   "s": 54.587,
+   "e": 55.392
+  },
+  {
+   "text": "may koneksyon ito sa emotional security at attachment.",
+   "s": 55.702,
+   "e": 58.538
+  },
+  {
+   "text": "May mga taong mas nakakaramdam ng seguridad kapag naririnig nila ang pagmamahal,",
+   "s": 59.093,
+   "e": 63.237
+  },
+  {
+   "text": "habang ang iba naman ay mas nararamdaman ito sa actions.",
+   "s": 63.656,
+   "e": 66.641
+  },
+  {
+   "text": "Pero tandaan,",
+   "s": 67.111,
+   "e": 67.829
+  },
+  {
+   "text": "hindi ibig sabihin na kailangan mong patunayan ang pagmamahal mo every single minute.",
+   "s": 68.183,
+   "e": 72.355
+  },
+  {
+   "text": "Ang healthy relationship,",
+   "s": 72.914,
+   "e": 74.004
+  },
+  {
+   "text": "may tiwala,",
+   "s": 74.343,
+   "e": 75.049
+  },
+  {
+   "text": "communication, at understanding.",
+   "s": 75.337,
+   "e": 77.167
+  },
+  {
+   "text": "Kaya kung may taong humihingi sa'yo ng reassurance,",
+   "s": 77.695,
+   "e": 80.102
+  },
+  {
+   "text": "huwag mo agad isipin na hindi siya marunong magtiwala.",
+   "s": 80.443,
+   "e": 82.843
+  },
+  {
+   "text": "At kung ikaw naman yung laging nangangailangan nito,",
+   "s": 83.342,
+   "e": 85.52
+  },
+  {
+   "text": "tandaan mong deserve mong mahalin nang hindi palaging nagdududa sa sarili mo.",
+   "s": 85.96,
+   "e": 89.845
+  },
+  {
+   "text": "Kasi minsan\u2026 hindi sapat na alam mong mahal ka.",
+   "s": 90.421,
+   "e": 93.207
+  },
+  {
+   "text": "Kailangan mo ring maramdaman.",
+   "s": 93.74,
+   "e": 95.018
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "duration": 121.54775,
+ "frames30": 3646,
+ "source": "silence-align (cost 5.17)",
+ "segments": [
+  [
+   0.0,
+   0.335374
+  ],
+  [
+   0.638503,
+   1.190816
+  ],
+  [
+   1.794785,
+   3.666961
+  ],
+  [
+   3.924444,
+   5.61127
+  ],
+  [
+   5.916327,
+   6.794739
+  ],
+  [
+   7.396961,
+   8.293991
+  ],
+  [
+   8.576395,
+   9.484308
+  ],
+  [
+   9.758435,
+   10.460612
+  ],
+  [
+   10.979569,
+   11.209138
+  ],
+  [
+   11.401088,
+   12.687075
+  ],
+  [
+   13.423061,
+   15.413424
+  ],
+  [
+   15.735941,
+   18.349252
+  ],
+  [
+   18.963469,
+   19.522676
+  ],
+  [
+   19.719932,
+   20.380317
+  ],
+  [
+   20.930726,
+   21.447438
+  ],
+  [
+   21.738753,
+   22.198118
+  ],
+  [
+   22.833469,
+   23.381995
+  ],
+  [
+   23.585918,
+   24.744014
+  ],
+  [
+   25.290295,
+   25.824422
+  ],
+  [
+   26.119161,
+   27.644875
+  ],
+  [
+   28.231723,
+   31.765238
+  ],
+  [
+   32.268526,
+   33.489002
+  ],
+  [
+   34.182812,
+   36.614014
+  ],
+  [
+   36.897234,
+   39.273175
+  ],
+  [
+   39.857188,
+   42.891111
+  ],
+  [
+   43.084512,
+   44.771066
+  ],
+  [
+   45.023379,
+   46.116304
+  ],
+  [
+   46.674036,
+   47.141179
+  ],
+  [
+   47.622902,
+   49.922585
+  ],
+  [
+   50.344263,
+   52.569887
+  ],
+  [
+   52.782222,
+   53.487823
+  ],
+  [
+   53.639705,
+   55.345669
+  ],
+  [
+   55.878685,
+   57.702676
+  ],
+  [
+   58.090136,
+   60.809274
+  ],
+  [
+   60.956032,
+   61.533379
+  ],
+  [
+   61.901088,
+   62.684082
+  ],
+  [
+   62.947234,
+   64.150612
+  ],
+  [
+   64.738141,
+   67.600612
+  ],
+  [
+   67.909184,
+   69.112313
+  ],
+  [
+   69.263243,
+   70.393016
+  ],
+  [
+   70.954376,
+   72.3161
+  ],
+  [
+   72.810317,
+   74.451202
+  ],
+  [
+   74.942472,
+   76.914059
+  ],
+  [
+   77.040204,
+   77.994127
+  ],
+  [
+   78.554853,
+   81.114603
+  ],
+  [
+   81.483016,
+   83.583764
+  ],
+  [
+   83.732902,
+   84.365374
+  ],
+  [
+   85.017211,
+   85.825125
+  ],
+  [
+   86.320726,
+   89.075782
+  ],
+  [
+   89.609569,
+   91.706463
+  ],
+  [
+   91.878095,
+   92.663787
+  ],
+  [
+   93.232041,
+   96.777732
+  ],
+  [
+   97.081361,
+   97.546032
+  ],
+  [
+   97.763152,
+   98.374853
+  ],
+  [
+   98.991837,
+   100.124694
+  ],
+  [
+   100.557982,
+   101.748776
+  ],
+  [
+   101.924762,
+   103.687415
+  ],
+  [
+   104.26449,
+   104.805941
+  ],
+  [
+   105.12483,
+   107.508481
+  ],
+  [
+   108.09458,
+   109.653855
+  ],
+  [
+   109.776508,
+   110.744762
+  ],
+  [
+   110.897234,
+   111.062018
+  ],
+  [
+   111.711293,
+   115.386599
+  ],
+  [
+   115.999116,
+   116.53483
+  ],
+  [
+   116.879524,
+   119.71059
+  ],
+  [
+   119.980159,
+   121.283673
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Hi,",
+   "s": 0.0,
+   "e": 0.335
+  },
+  {
+   "text": "I'm Josh.",
+   "s": 0.639,
+   "e": 1.191
+  },
+  {
+   "text": "Napansin mo ba na minsan,",
+   "s": 1.795,
+   "e": 3.667
+  },
+  {
+   "text": "kapag maayos naman ang relasyon mo,",
+   "s": 3.924,
+   "e": 5.611
+  },
+  {
+   "text": "parang may kulang?",
+   "s": 5.916,
+   "e": 6.795
+  },
+  {
+   "text": "Walang away.",
+   "s": 7.397,
+   "e": 8.294
+  },
+  {
+   "text": "Walang selosan.",
+   "s": 8.576,
+   "e": 9.484
+  },
+  {
+   "text": "Walang habulan.",
+   "s": 9.758,
+   "e": 10.461
+  },
+  {
+   "text": "Pero bakit parang nakababagot?",
+   "s": 10.98,
+   "e": 12.687
+  },
+  {
+   "text": "Kapag galing ka sa mapanakit na relasyon,",
+   "s": 13.423,
+   "e": 15.413
+  },
+  {
+   "text": "maaaring nasanay ka sa kawalan ng kasiguraduhan.",
+   "s": 15.736,
+   "e": 18.349
+  },
+  {
+   "text": "Minsan,",
+   "s": 18.963,
+   "e": 19.523
+  },
+  {
+   "text": "malambing siya.",
+   "s": 19.72,
+   "e": 20.38
+  },
+  {
+   "text": "Minsan,",
+   "s": 20.931,
+   "e": 21.447
+  },
+  {
+   "text": "malamig.",
+   "s": 21.739,
+   "e": 22.198
+  },
+  {
+   "text": "Minsan,",
+   "s": 22.833,
+   "e": 23.382
+  },
+  {
+   "text": "mahal na mahal ka.",
+   "s": 23.586,
+   "e": 24.744
+  },
+  {
+   "text": "Minsan,",
+   "s": 25.29,
+   "e": 25.824
+  },
+  {
+   "text": "para bang hindi ka niya kilala.",
+   "s": 26.119,
+   "e": 27.645
+  },
+  {
+   "text": "At dahil hindi mo alam kung kailan ka niya muling bibigyan ng atensyon,",
+   "s": 28.232,
+   "e": 31.765
+  },
+  {
+   "text": "lagi kang naghihintay.",
+   "s": 32.269,
+   "e": 33.489
+  },
+  {
+   "text": "May konsepto sa sikolohiya na tinatawag na pabagu-bagong pagbibigay ng gantimpala.",
+   "s": 34.183,
+   "e": 39.273
+  },
+  {
+   "text": "Nangyayari ito kapag ang isang gantimpala o atensyon ay ibinibigay nang hindi tiyak o hindi palagian.",
+   "s": 39.857,
+   "e": 46.116
+  },
+  {
+   "text": "Halimbawa,",
+   "s": 46.674,
+   "e": 47.141
+  },
+  {
+   "text": "hindi mo alam kung kailan siya magiging malambing.",
+   "s": 47.623,
+   "e": 49.923
+  },
+  {
+   "text": "Kaya inaabangan mo ang bawat mensahe,",
+   "s": 50.344,
+   "e": 52.57
+  },
+  {
+   "text": "atensyon,",
+   "s": 52.782,
+   "e": 53.488
+  },
+  {
+   "text": "at pagbabago ng kaniyang kilos.",
+   "s": 53.64,
+   "e": 55.346
+  },
+  {
+   "text": "Kapag paulit-ulit itong nangyari,",
+   "s": 55.879,
+   "e": 57.703
+  },
+  {
+   "text": "maaari mong masanay na iugnay ang pagmamahal sa kaba,",
+   "s": 58.09,
+   "e": 61.533
+  },
+  {
+   "text": "paghihintay,",
+   "s": 61.901,
+   "e": 62.684
+  },
+  {
+   "text": "at matinding emosyon.",
+   "s": 62.947,
+   "e": 64.151
+  },
+  {
+   "text": "Kaya kapag nakatagpo ka ng taong palaging nandiyan,",
+   "s": 64.738,
+   "e": 67.601
+  },
+  {
+   "text": "marunong rumespeto,",
+   "s": 67.909,
+   "e": 69.112
+  },
+  {
+   "text": "at handang umunawa...",
+   "s": 69.263,
+   "e": 70.393
+  },
+  {
+   "text": "Parang wala kang hinahabol.",
+   "s": 70.954,
+   "e": 72.316
+  },
+  {
+   "text": "Wala kang kailangang patunayan.",
+   "s": 72.81,
+   "e": 74.451
+  },
+  {
+   "text": "Hindi mo kailangang mag-isip nang sobra kung mahal ka pa ba niya.",
+   "s": 74.942,
+   "e": 77.994
+  },
+  {
+   "text": "At dahil hindi ka sanay sa ganitong kapayapaan,",
+   "s": 78.555,
+   "e": 81.115
+  },
+  {
+   "text": "maaari mong mapagkamalang pagkabagot ang seguridad.",
+   "s": 81.483,
+   "e": 84.365
+  },
+  {
+   "text": "Pero tandaan mo...",
+   "s": 85.017,
+   "e": 85.825
+  },
+  {
+   "text": "Hindi lahat ng matinding emosyon ay pagmamahal.",
+   "s": 86.321,
+   "e": 89.076
+  },
+  {
+   "text": "At hindi lahat ng tahimik na relasyon ay nakababagot.",
+   "s": 89.61,
+   "e": 92.664
+  },
+  {
+   "text": "Ang malusog na relasyon ay hindi nangangahulugang wala nang kilig,",
+   "s": 93.232,
+   "e": 96.778
+  },
+  {
+   "text": "saya,",
+   "s": 97.081,
+   "e": 97.546
+  },
+  {
+   "text": "o pagsubok.",
+   "s": 97.763,
+   "e": 98.375
+  },
+  {
+   "text": "Ang ibig sabihin nito,",
+   "s": 98.992,
+   "e": 100.125
+  },
+  {
+   "text": "hindi mo kailangang masaktan para maramdaman na mahal ka.",
+   "s": 100.558,
+   "e": 103.687
+  },
+  {
+   "text": "Minsan,",
+   "s": 104.264,
+   "e": 104.806
+  },
+  {
+   "text": "hindi nakababagot ang pagmamahal na payapa.",
+   "s": 105.125,
+   "e": 107.508
+  },
+  {
+   "text": "Hindi ka lang sanay na mahalin nang hindi ka nasasaktan.",
+   "s": 108.095,
+   "e": 111.062
+  },
+  {
+   "text": "Huwag mong isipin na wala nang pagmamahal dahil wala nang kaguluhan.",
+   "s": 111.711,
+   "e": 115.387
+  },
+  {
+   "text": "Minsan,",
+   "s": 115.999,
+   "e": 116.535
+  },
+  {
+   "text": "ang kapayapaan mismo ang uri ng pagmamahal na matagal mo nang kailangan.",
+   "s": 116.88,
+   "e": 121.284
+  }
+ ]
+}

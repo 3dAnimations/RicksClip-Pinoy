@@ -1,0 +1,14 @@
+/web/toon.js
+/review/frames/
+/renders/
+__pycache__/
+# Unmodified local files from new_project.py. The still renderer imports boards.js.
+/web/index.html
+/web/lib/three.module.js
+/web/main.js
+/web/main_template.js
+/web/motion.js
+/web/paint.js
+/web/roman.js
+/web/story_reference.js
+/web/toonbase.js

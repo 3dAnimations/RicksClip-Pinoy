@@ -1,0 +1,13 @@
+# Backup-repo exclusions: skill source only, never finished render outputs
+**/node_modules/
+**/__pycache__/
+*.pyc
+.DS_Store
+.env
+**/renders/
+**/review/
+**/frames/
+*.mp4
+*.mov
+*.wav
+!assets/monsters/samples/*.mp4

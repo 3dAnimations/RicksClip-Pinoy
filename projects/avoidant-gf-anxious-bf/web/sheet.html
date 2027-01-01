@@ -1,0 +1,100 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="s" width="1920" height="1280"></canvas>
+<script type="module">
+import * as T from './toon.js';
+import { CAST } from '../avoidant-gf-anxious-bf_cast.js';
+const c = document.getElementById('s'), g = c.getContext('2d');
+
+g.fillStyle = '#f4ebd9';
+g.fillRect(0, 0, 1920, 1280);
+g.fillStyle = '#1f2533';
+g.fillRect(0, 0, 1920, 112);
+g.fillStyle = '#f5b942';
+g.fillRect(0, 112, 1920, 7);
+
+g.fillStyle = '#fff8ea';
+g.font = '900 38px Arial, sans-serif';
+g.textAlign = 'center';
+g.fillText('AVOIDANT GF & ANXIOUS BF — CAST DESIGN SHEET (R1)', 960, 54);
+g.font = '700 20px Arial, sans-serif';
+g.fillStyle = '#f5d292';
+g.fillText('NEW cast (Camille & Rafael) + LOCKED Josh Option A narrator (narration/branding ONLY) · Hybrid ricks-clip + Blender Eevee BGs', 960, 89);
+
+function drawPanel(x, y, w, h, title, sub, accent, drawFn) {
+  g.fillStyle = accent ? '#fff8ea' : '#fbf6ec';
+  g.strokeStyle = accent ? '#f5b942' : 'rgba(43,33,29,0.20)';
+  g.lineWidth = accent ? 4.5 : 2.5;
+  g.beginPath(); g.roundRect(x, y, w, h, 18); g.fill(); g.stroke();
+  drawFn(x + w / 2, y + h - 102);
+  g.fillStyle = '#2b1f1c'; g.font = '900 20px Arial, sans-serif'; g.textAlign = 'center';
+  g.fillText(title, x + w / 2, y + h - 46);
+  g.fillStyle = '#6f5b49'; g.font = '700 15px Arial, sans-serif';
+  g.fillText(sub, x + w / 2, y + h - 22);
+}
+
+const groundShadow = (cx, gy) => {
+  g.fillStyle = 'rgba(43,33,29,0.12)';
+  g.beginPath(); g.ellipse(cx, gy + 5, 76, 12, 0, 0, 7); g.fill();
+};
+
+// Row 1: NEW STORY CAST (Camille x3, Rafael x3)
+g.fillStyle = '#6f5b49'; g.font = '900 22px Arial, sans-serif'; g.textAlign = 'left';
+g.fillText('1 · NEW STORY CAST (fresh designs — never reusing Josh\'s look)', 40, 160);
+
+const row1 = [
+  { t: 'CAMILLE · Guarded', s: 'neutral · arms crossed', fn: (cx, gy) => { groundShadow(cx, gy); g.save(); g.translate(cx, gy); g.scale(0.56, 0.56); T.rick(g, CAST.camille, { expr: 'neutral', L: 'cross', R: 'cross', look: -0.4 }); g.restore(); } },
+  { t: 'CAMILLE · Overwhelmed', s: 'think · quiet phone', fn: (cx, gy) => { groundShadow(cx, gy); g.save(); g.translate(cx, gy); g.scale(0.56, 0.56); T.rick(g, CAST.camille, { expr: 'think', R: 'hold', propR: 'phone', L: 'chin', headTilt: -4, look: -0.5 }); g.restore(); } },
+  { t: 'CAMILLE · Soft Payoff', s: 'smile · reassured', fn: (cx, gy) => { groundShadow(cx, gy); g.save(); g.translate(cx, gy); g.scale(0.56, 0.56); T.rick(g, CAST.camille, { expr: 'smile', L: 'hang', R: 'hold', propR: 'phone', look: 0.3 }); g.restore(); } },
+  { t: 'RAFAEL · Waiting 11pm', s: 'nervous · phone up', fn: (cx, gy) => { groundShadow(cx, gy); g.save(); g.translate(cx, gy); g.scale(0.56, 0.56); T.rick(g, CAST.rafael, { expr: 'nervous', R: 'holdUp', propR: 'phone', L: 'hang', look: 0.5 }); g.restore(); } },
+  { t: 'RAFAEL · Sent & Regret', s: 'shock · mouth hand', fn: (cx, gy) => { groundShadow(cx, gy); g.save(); g.translate(cx, gy); g.scale(0.56, 0.56); T.rick(g, CAST.rafael, { expr: 'shock', R: 'hold', propR: 'phone', L: 'mouth', headTilt: 3 }); g.restore(); } },
+  { t: 'RAFAEL · Calm Relief', s: 'beam · breathing easy', fn: (cx, gy) => { groundShadow(cx, gy); g.save(); g.translate(cx, gy); g.scale(0.56, 0.56); T.rick(g, CAST.rafael, { expr: 'beam', R: 'hang', L: 'hip', look: -0.2 }); g.restore(); } },
+];
+row1.forEach((p, i) => drawPanel(40 + i * 310, 182, 290, 480, p.t, p.s, false, p.fn));
+
+// Row 2: LOCKED JOSH NARRATOR + COLOR/MOOD SWATCH + STANDING RULES
+g.fillStyle = '#6f5b49'; g.font = '900 22px Arial, sans-serif'; g.textAlign = 'left';
+g.fillText('2 · LOCKED NARRATOR (Option A Classic Casual — intro "Hi, I\'m Josh." & outro "Follow ka.")', 40, 718);
+
+drawPanel(40, 742, 340, 480, 'JOSH · Intro Wave', '"Hi, I\'m Josh." (0:00)', true, (cx, gy) => {
+  groundShadow(cx, gy);
+  const st = T.narratorStateAt(0.4, { spans: [[0, 5]], beats: [{ t: 0, preset: 'wave', expr: 'grin' }], words: [{ w: 'Josh.', t0: 0.2, t1: 1.0 }] });
+  g.save(); g.translate(cx, gy); g.scale(0.55, 0.55); T.drawJosh(g, st); g.restore();
+});
+
+drawPanel(400, 742, 340, 480, 'JOSH · Follow Outro', '"Follow ka." thumb + wink', true, (cx, gy) => {
+  groundShadow(cx, gy);
+  const st = T.narratorStateAt(1.0, { spans: [[0, 5]], beats: [{ t: 0, preset: 'thumb', expr: 'wink' }], words: [{ w: 'Follow', t0: 0.2, t1: 1.2 }] });
+  g.save(); g.translate(cx, gy); g.scale(0.55, 0.55); T.drawJosh(g, st); g.restore();
+});
+
+// Extras sample (from walk_cast.js)
+drawPanel(760, 742, 320, 480, 'EXTRAS · Cafe Reactors', 'walk_cast.js (barista)', false, (cx, gy) => {
+  groundShadow(cx, gy);
+  const barista = (typeof WALK_CAST !== 'undefined' && (WALK_CAST.barista || WALK_CAST.chef || WALK_CAST.waitress)) || { outfit: 'apron', top: '#4a6b5d', hairStyle: 'hair', hair: '#2a201c' };
+  g.save(); g.translate(cx, gy); g.scale(0.53, 0.53); T.rick(g, barista, { expr: 'smile', R: 'hold', propR: 'coffee', L: 'hang' }); g.restore();
+});
+
+// Summary Card
+g.fillStyle = '#1f2533'; g.strokeStyle = '#f5b942'; g.lineWidth = 3;
+g.beginPath(); g.roundRect(1100, 742, 780, 480, 18); g.fill(); g.stroke();
+g.fillStyle = '#f5d292'; g.font = '900 24px Arial, sans-serif'; g.textAlign = 'left';
+g.fillText('PRODUCTION SPEC SUMMARY', 1140, 796);
+g.fillStyle = '#e5e9f0'; g.font = '600 17px Arial, sans-serif';
+const bullets = [
+  'Title: Avoidant GF & Anxious BF (Role Reversal)',
+  'Skill: ricks-clip Hybrid (Blender 3D BGs + smooth JS chars)',
+  'Hook #2: "Kailan naging masama magtanong kung okay pa?"',
+  'Voice: Kuya Pedro v4 (real take: 74.92s · 0 API credits)',
+  'Music: Alex Crichton — Merry Christmas, i miss you (ducked)',
+  'SFX: 24 Hydra Python cues (buzz, typing, pop, chimes)',
+  'Captions: 1-word Lilita One · waveform sync · y=1680',
+  'Format: Single 9:16 Portrait (1080×1920 @30fps final)',
+  'Branding: "Hi, I\'m Josh." + "Follow ka." thumb/wink outro',
+];
+bullets.forEach((b, i) => {
+  g.fillStyle = '#f5b942'; g.beginPath(); g.arc(1148, 848 + i * 38, 4.5, 0, 7); g.fill();
+  g.fillStyle = '#e5e9f0'; g.fillText(b, 1166, 854 + i * 38);
+});
+
+window.ready = true;
+</script></body></html>

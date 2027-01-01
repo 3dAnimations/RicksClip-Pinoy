@@ -1,0 +1,23 @@
+[
+  {"t":0.56, "name":"paper", "duration":0.26, "level":-33, "pan":0.26, "pitch":0.83, "action":"Kit fidgets with the folded horn"},
+  {"t":1.43, "name":"swish.wav", "duration":0.21, "level":-34, "pan":-0.09, "pitch":1.26, "action":"Dong leans into frame"},
+  {"t":3.26, "name":"brush.wav", "duration":0.19, "level":-35, "pan":0.16, "pitch":1.8, "action":"Swipe"},
+  {"t":4.10, "name":"click", "duration":0.08, "level":-33, "pan":0.19, "pitch":0.89, "action":"Phone tap"},
+  {"t":5.85, "name":"pop.wav", "duration":0.13, "level":-27, "pan":0.0, "pitch":0.92, "action":"Phone post appears"},
+  {"t":7.45, "name":"cloth", "duration":0.21, "level":-35, "pan":0.32, "pitch":0.92, "action":"Ate folds her arms"},
+  {"t":8.23, "name":"pop.wav", "duration":0.09, "level":-32, "pan":-0.21, "pitch":1.41, "action":"Kit's eyes widen"},
+  {"t":9.40, "name":"swish.wav", "duration":0.25, "level":-36, "pan":-0.1, "pitch":0.85, "action":"Back to Mama"},
+  {"t":10.97, "name":"paper", "duration":0.35, "level":-27, "pan":0.21, "pitch":0.8, "action":"Unfold paper horn"},
+  {"t":11.04, "name":"boing.wav", "duration":0.38, "level":-29, "pan":0.22, "pitch":1.66, "action":"Horn springs upright"},
+  {"t":12.575, "name":"thud.wav", "duration":0.31, "level":-31, "pan":0.4, "pitch":1.12, "action":"Distant fireworks"},
+  {"t":12.66, "name":"paper", "duration":0.34, "level":-35, "pan":0.43, "pitch":0.72, "action":"Spark trails"},
+  {"t":13.41, "name":"plop", "duration":0.15, "level":-30, "pan":0.33, "pitch":1.95, "action":"Question mark"},
+  {"t":15.331, "name":"slide_down.wav", "duration":0.48, "level":-23.5, "pan":0.21, "pitch":1.78, "action":"Horn buckles at first laugh"},
+  {"t":15.342, "name":"paper", "duration":0.2, "level":-27, "pan":0.21, "pitch":0.85, "action":"Concertina joint folds"},
+  {"t":16.09, "name":"cloth", "duration":0.37, "level":-35, "pan":-0.29, "pitch":1.0, "action":"Dong shakes laughing"},
+  {"t":18.76, "name":"click", "duration":0.075, "level":-36, "pan":0.19, "pitch":0.76, "action":"Back to the phone"},
+  {"t":20.96, "name":"swish.wav", "duration":0.25, "level":-34, "pan":-0.22, "pitch":1.08, "action":"Dong leans over"},
+  {"t":22.47, "name":"cloth", "duration":0.2, "level":-38, "pan":0.15, "pitch":0.85, "action":"Family turns to look"},
+  {"t":24.289, "name":"pop.wav", "duration":0.1, "level":-27, "pan":0.25, "pitch":1.18, "action":"Kit's side-eye"},
+  {"t":25.92, "name":"paper", "duration":0.26, "level":-32, "pan":0.18, "pitch":0.81, "action":"Final droop"}
+]

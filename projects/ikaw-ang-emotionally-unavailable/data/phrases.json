@@ -1,0 +1,343 @@
+{
+ "duration": 66.50775,
+ "frames30": 1995,
+ "source": "silence-align (cost 3.73)",
+ "segments": [
+  [
+   0.0,
+   0.326803
+  ],
+  [
+   0.635283,
+   1.212585
+  ],
+  [
+   1.80322,
+   2.460113
+  ],
+  [
+   2.613764,
+   3.192222
+  ],
+  [
+   3.737211,
+   5.280703
+  ],
+  [
+   5.793673,
+   7.333651
+  ],
+  [
+   7.877755,
+   10.548209
+  ],
+  [
+   11.164399,
+   12.143787
+  ],
+  [
+   12.682857,
+   13.241519
+  ],
+  [
+   13.568141,
+   14.150794
+  ],
+  [
+   14.676667,
+   15.36576
+  ],
+  [
+   15.721587,
+   16.045102
+  ],
+  [
+   16.185306,
+   16.351565
+  ],
+  [
+   16.793356,
+   17.926803
+  ],
+  [
+   18.433787,
+   19.169456
+  ],
+  [
+   19.636304,
+   20.231519
+  ],
+  [
+   20.723333,
+   21.321746
+  ],
+  [
+   21.800544,
+   22.367007
+  ],
+  [
+   22.496621,
+   24.129819
+  ],
+  [
+   24.601066,
+   26.266712
+  ],
+  [
+   26.646689,
+   27.86619
+  ],
+  [
+   28.261519,
+   31.518322
+  ],
+  [
+   31.676122,
+   31.808345
+  ],
+  [
+   32.288844,
+   34.17322
+  ],
+  [
+   34.660227,
+   36.013719
+  ],
+  [
+   36.222676,
+   37.178231
+  ],
+  [
+   37.711474,
+   39.604739
+  ],
+  [
+   39.938186,
+   40.909478
+  ],
+  [
+   41.435238,
+   42.650227
+  ],
+  [
+   43.044898,
+   44.566213
+  ],
+  [
+   45.009796,
+   47.234558
+  ],
+  [
+   47.667596,
+   49.537642
+  ],
+  [
+   49.955941,
+   52.192608
+  ],
+  [
+   52.328209,
+   52.558481
+  ],
+  [
+   53.000726,
+   55.337279
+  ],
+  [
+   55.740227,
+   57.1722
+  ],
+  [
+   57.67458,
+   59.124036
+  ],
+  [
+   59.606803,
+   60.134921
+  ],
+  [
+   60.562472,
+   62.366576
+  ],
+  [
+   62.804558,
+   65.350136
+  ],
+  [
+   65.814739,
+   66.286463
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Hi,",
+   "s": 0.0,
+   "e": 0.327
+  },
+  {
+   "text": "I'm Josh.",
+   "s": 0.635,
+   "e": 1.213
+  },
+  {
+   "text": "Sabi mo,",
+   "s": 1.803,
+   "e": 2.46
+  },
+  {
+   "text": "cold siya.",
+   "s": 2.614,
+   "e": 3.192
+  },
+  {
+   "text": "Pero tuwing may lumalapit sa'yo...",
+   "s": 3.737,
+   "e": 5.281
+  },
+  {
+   "text": "ikaw ang unang lumalayo.",
+   "s": 5.794,
+   "e": 7.334
+  },
+  {
+   "text": "Paano kung ikaw pala ang emotionally unavailable?",
+   "s": 7.878,
+   "e": 10.548
+  },
+  {
+   "text": "Nag-text si Krista,",
+   "s": 11.164,
+   "e": 12.144
+  },
+  {
+   "text": "\"Kamusta ka?",
+   "s": 12.683,
+   "e": 13.242
+  },
+  {
+   "text": "Miss na kita.\"",
+   "s": 13.568,
+   "e": 14.151
+  },
+  {
+   "text": "Binasa mo.",
+   "s": 14.677,
+   "e": 15.366
+  },
+  {
+   "text": "Nag-type ka.",
+   "s": 15.722,
+   "e": 16.352
+  },
+  {
+   "text": "Tapos binura mo rin.",
+   "s": 16.793,
+   "e": 17.927
+  },
+  {
+   "text": "Ang sinagot mo:",
+   "s": 18.434,
+   "e": 19.169
+  },
+  {
+   "text": "\"Busy lang.\"",
+   "s": 19.636,
+   "e": 20.232
+  },
+  {
+   "text": "Pero totoo?",
+   "s": 20.723,
+   "e": 21.322
+  },
+  {
+   "text": "Ikaw ang pinaka-free sa buong araw mo.",
+   "s": 21.801,
+   "e": 24.13
+  },
+  {
+   "text": "Hindi mo sinabing ayaw mo sa kanya.",
+   "s": 24.601,
+   "e": 26.267
+  },
+  {
+   "text": "Sinabi mong busy ka \u2014 kasi mas madaling magtago sa trabaho kaysa amining natatakot ka.",
+   "s": 26.647,
+   "e": 31.808
+  },
+  {
+   "text": "Ganito 'yan pag ikaw ang lumalayo.",
+   "s": 32.289,
+   "e": 34.173
+  },
+  {
+   "text": "Seryoso na ang usapan,",
+   "s": 34.66,
+   "e": 36.014
+  },
+  {
+   "text": "bigla kang magjo-joke.",
+   "s": 36.223,
+   "e": 37.178
+  },
+  {
+   "text": "Napapansin na niya ang nararamdaman mo,",
+   "s": 37.711,
+   "e": 39.605
+  },
+  {
+   "text": "bigla kang tahimik.",
+   "s": 39.938,
+   "e": 40.909
+  },
+  {
+   "text": "At kapag hinanap ka niya,",
+   "s": 41.435,
+   "e": 42.65
+  },
+  {
+   "text": "doon ka pa lalong mawawala.",
+   "s": 43.045,
+   "e": 44.566
+  },
+  {
+   "text": "Hindi dahil wala kang nararamdaman, Paolo.",
+   "s": 45.01,
+   "e": 47.235
+  },
+  {
+   "text": "Sobra nga ang nararamdaman mo \u2014 kaya inuuna mong umalis bago ka pa masaktan.",
+   "s": 47.668,
+   "e": 52.558
+  },
+  {
+   "text": "Kaya bago mo sabihin ulit na siya ang cold...",
+   "s": 53.001,
+   "e": 55.337
+  },
+  {
+   "text": "tanungin mo muna ang sarili mo:",
+   "s": 55.74,
+   "e": 57.172
+  },
+  {
+   "text": "sino ba talaga ang lumalayo?",
+   "s": 57.675,
+   "e": 59.124
+  },
+  {
+   "text": "Ikaw ba \u2014 ikaw rin ba ang unang lumalayo?",
+   "s": 59.607,
+   "e": 62.367
+  },
+  {
+   "text": "Araw-araw tayong mag-usap tungkol sa relasyon.",
+   "s": 62.805,
+   "e": 65.35
+  },
+  {
+   "text": "Follow ka.",
+   "s": 65.815,
+   "e": 66.286
+  }
+ ]
+}

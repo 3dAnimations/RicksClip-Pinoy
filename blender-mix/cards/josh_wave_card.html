@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style></head>
+<body><canvas id="s" width="900" height="1300"></canvas>
+<script type="module">
+import { drawJosh } from '../../characters/josh_brand.js';
+const c = document.getElementById('s'), g = c.getContext('2d');
+g.clearRect(0, 0, 900, 1300);
+g.save(); g.translate(450, 1220); g.scale(1.55, 1.55);
+drawJosh(g, { L: 'wave', R: 'hang', expr: 'grin', headTilt: -2.2 });
+g.restore();
+document.title = 'done';
+</script></body></html>

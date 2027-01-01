@@ -1,0 +1,70 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="s" width="1920" height="1180"></canvas>
+<script type="module">
+import * as T from './toon.js';
+import { CAST } from '../assurance-vs-reassurance_cast.js';
+const c = document.getElementById('s'), g = c.getContext('2d');
+
+g.fillStyle = '#f4ebd9'; g.fillRect(0, 0, 1920, 1180);
+g.fillStyle = '#20263a'; g.fillRect(0, 0, 1920, 114);
+g.fillStyle = '#e8a33d'; g.fillRect(0, 114, 1920, 8);
+g.fillStyle = '#fff8ea'; g.font = '900 36px Arial, sans-serif'; g.textAlign = 'center';
+g.fillText('ASSURANCE VS. REASSURANCE — CAST DESIGN SHEET (STAGE 1)', 960, 52);
+g.font = '700 19px Arial, sans-serif'; g.fillStyle = '#f5d292';
+g.fillText('Hindi Ka Needy, Gusto Mo Lang Maramdaman Na Mahal Ka. · Locked Josh (Narration ONLY) + 100% NEW Pinoy Story Cast', 960, 88);
+
+const cards = [
+  { key: 'josh',   name: 'JOSH (LOCKED)', role: 'Permanent Narrator ONLY', detail: 'Option A · "Hi, I\'m Josh." intro', bg: '#fff8ea', bd: '#e8a33d', lw: 5, badge: 'EXCLUSIVE NARRATOR', draw: (g) => T.drawJosh(g, { ...T.JOSH_POSES.wave, wavePhase: 0.25 }) },
+  { key: 'mica',   name: 'MICA',          role: 'Lead Woman (Reassurance)', detail: 'Coral dress · chestnut bun · no glasses', bg: '#fbf6ec', bd: 'rgba(43,33,29,0.2)', lw: 3, draw: (g) => T.rick(g, CAST.mica, { expr: 'think', L: 'holdUp', propL: 'phone', R: 'chin' }) },
+  { key: 'rafael', name: 'RAFAEL',        role: 'Lead Man (Partner)',       detail: 'Sage polo · slate pants · neat hair', bg: '#fbf6ec', bd: 'rgba(43,33,29,0.2)', lw: 3, draw: (g) => T.rick(g, CAST.rafael, { expr: 'grin', R: 'wave', L: 'hang' }) },
+  { key: 'tess',   name: 'ATE TESS',      role: 'Kapehan Owner (Extra)',    detail: 'Teal blouse · apron · curly hair', bg: '#fbf6ec', bd: 'rgba(43,33,29,0.2)', lw: 3, draw: (g) => T.rick(g, CAST.tess, { expr: 'smile', R: 'holdUp', propR: 'coffee', L: 'hip' }) },
+  { key: 'jun',    name: 'KUYA JUN',      role: 'Plaza Regular (Extra)',    detail: 'Cobalt tee · khaki · flatcap', bg: '#fbf6ec', bd: 'rgba(43,33,29,0.2)', lw: 3, draw: (g) => T.rick(g, CAST.jun, { expr: 'smile', R: 'thumb', L: 'hang' }) },
+  { key: 'nika',   name: 'NIKA',          role: 'Passerby (Extra)',         detail: 'Ochre-gold dress · pigtails', bg: '#fbf6ec', bd: 'rgba(43,33,29,0.2)', lw: 3, draw: (g) => T.rick(g, CAST.nika, { expr: 'smugsmile', L: 'wave', R: 'hang' }) },
+];
+
+const cw = 296, gap = 14, sx = 34;
+cards.forEach((it, i) => {
+  const x = sx + i * (cw + gap), cx = x + cw / 2;
+  g.fillStyle = it.bg; g.strokeStyle = it.bd; g.lineWidth = it.lw;
+  g.beginPath(); g.roundRect(x, 162, cw, 536, 18); g.fill(); g.stroke();
+  if (it.badge) {
+    g.fillStyle = '#e8a33d'; g.beginPath(); g.roundRect(cx - 102, 176, 204, 28, 14); g.fill();
+    g.fillStyle = '#20263a'; g.font = '900 12.5px Arial, sans-serif'; g.textAlign = 'center';
+    g.fillText(it.badge, cx, 195);
+  }
+  g.fillStyle = 'rgba(43,33,29,0.12)'; g.beginPath(); g.ellipse(cx, 594, 58, 10, 0, 0, 7); g.fill();
+  g.save(); g.translate(cx, 588); g.scale(0.50, 0.50); it.draw(g); g.restore();
+  g.fillStyle = '#2b1f1c'; g.font = '900 20px Arial, sans-serif'; g.textAlign = 'center';
+  g.fillText(it.name, cx, 632);
+  g.fillStyle = '#6f5b49'; g.font = '700 13.5px Arial, sans-serif';
+  g.fillText(it.role, cx, 656);
+  g.fillStyle = '#8b7765'; g.font = '700 12px Arial, sans-serif';
+  g.fillText(it.detail, cx, 676);
+});
+
+// Bottom strip: Couple emotional beats (Scene 1 -> Scene 3 -> Scene 5 -> Scene 6)
+g.fillStyle = '#6b5847'; g.font = '900 20px Arial, sans-serif'; g.textAlign = 'left';
+g.fillText('2 · STORY ACTING & EMOTION CHECK (Mica & Rafael — 100% NEW cast, zero Josh traits reused)', 34, 742);
+const beats = [
+  { t: 'SCENE 1 · WAITING',    sub: 'Mica checks phone',    fn: (g, cx) => { g.save(); g.translate(cx, 1044); g.scale(0.42, 0.42); T.rick(g, CAST.mica, { expr: 'nervous', L: 'holdUp', propL: 'phone', R: 'chin' }); g.restore(); } },
+  { t: 'SCENE 2 · WALKING',    sub: 'Happy together',       fn: (g, cx) => { for (const [dx, w, o] of [[-52, 'mica', { expr: 'smile', walk: 0.2 }], [52, 'rafael', { expr: 'grin', walk: 0.7 }]]) { g.save(); g.translate(cx + dx, 1044); g.scale(0.39, 0.39); T.rick(g, CAST[w], o); g.restore(); } } },
+  { t: 'SCENE 3 · "OKAY BA?"', sub: 'Phone down -> smile',  fn: (g, cx) => { for (const [dx, w, o] of [[-56, 'mica', { expr: 'beam', R: 'hold' }], [56, 'rafael', { expr: 'grin', L: 'hold', R: 'thumb' }]]) { g.save(); g.translate(cx + dx, 1044); g.scale(0.39, 0.39); T.rick(g, CAST[w], o); g.restore(); } } },
+  { t: 'SCENE 5 · REASSURE',   sub: 'Bench hold-hands',     fn: (g, cx) => { for (const [dx, w, o] of [[-54, 'mica', { pose: 'sit', expr: 'smugsmile', R: 'hold' }], [54, 'rafael', { pose: 'sit', expr: 'smile', L: 'hold' }]]) { g.save(); g.translate(cx + dx, 976); g.scale(0.39, 0.39); T.rick(g, CAST[w], o); g.restore(); } } },
+  { t: 'SCENE 6 · FINALE',     sub: 'Walk away at sunset',  fn: (g, cx) => { for (const [dx, w, o] of [[-52, 'mica', { expr: 'beam', walk: 0.3 }], [52, 'rafael', { expr: 'grin', walk: 0.8 }]]) { g.save(); g.translate(cx + dx, 1044); g.scale(0.39, 0.39); T.rick(g, CAST[w], o); g.restore(); } } },
+];
+const bw = 358, bgap = 16;
+beats.forEach((b, i) => {
+  const x = 34 + i * (bw + bgap), cx = x + bw / 2;
+  g.fillStyle = '#fbf6ec'; g.strokeStyle = 'rgba(43,33,29,0.16)'; g.lineWidth = 2.5;
+  g.beginPath(); g.roundRect(x, 760, bw, 354, 16); g.fill(); g.stroke();
+  b.fn(g, cx);
+  g.fillStyle = '#2b1f1c'; g.font = '900 16px Arial, sans-serif'; g.textAlign = 'center';
+  g.fillText(b.t, cx, 1080);
+  g.fillStyle = '#7d6a58'; g.font = '700 13px Arial, sans-serif';
+  g.fillText(b.sub, cx, 1100);
+});
+
+g.fillStyle = '#6f5b49'; g.font = '700 14px Arial, sans-serif'; g.textAlign = 'center';
+g.fillText('Sets: Cozy Pinoy Kwartho · Brgy. Maligaya Plaza · Kapehan ni Tess · Twilight Balcony (WORDS/ACTIONS/TIWALA) · Golden Bench · Sunset Promenade', 960, 1152);
+window.done = true;
+</script></body></html>

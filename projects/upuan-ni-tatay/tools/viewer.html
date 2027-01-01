@@ -1,0 +1,75 @@
+<!doctype html><html lang="fil"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ang Upuan ni Tatay · Storyboard</title>
+<style>
+@font-face{font-family:Lilita;src:url(data:font/ttf;base64,__FONT__) format("truetype")}
+body{margin:0;color:var(--foreground,#243239);font-family:var(--font-sans,system-ui,sans-serif)}
+main{max-width:730px;display:grid;grid-template-columns: minmax(188px,39%) minmax(0,1fr);gap:16px;margin:auto;align-items:center}
+figure{position:relative;margin:0;width:100%;container-type:inline-size;overflow:hidden;border-radius:var(--radius,12px)}
+figure img{display:block;width:100%;aspect-ratio:9/16}
+figcaption{position:absolute;bottom:13.33%;transform:translateY(50%);left:0;text-align:center;right:0;font:10.37cqw/1 Lilita;color:white;-webkit-text-stroke:1.85cqw #101017;paint-order:stroke fill}
+aside{min-width:0}
+nav{display:flex;align-items:center;justify-content:space-between;gap:6px}
+small{color:var(--muted-foreground,#67737b);font:600 11px var(--font-mono,monospace)}
+strong{display:block;font-weight:700;font-size:18px;line-height:1.3;margin-top:5px}
+audio{width:100%;height:42px;margin:14px 0 10px;display:block}
+section{display:grid;gap:7px;grid-template-columns:repeat(4,1fr);align-items:center}
+button{padding:0;cursor:pointer;background:var(--secondary,#e1e9ed);border:0;color:inherit;border-radius:8px;overflow:hidden;position:relative;font:inherit}
+button[aria-current=true]{outline:3px solid var(--chart-2,#0ca58f);outline-offset:1px}
+nav button{width:32px;height:36px;font-size:21px}
+section button{aspect-ratio:9/16}
+button img{display:block;width:100%}
+button span{position:absolute;top:3px;left:3px;color:white;background:#1b2b38ee;font-size:11px;font-weight:bold;border-radius:4px;padding:1px 4px}
+p{font-size:12px;line-height:1.45;margin:12px 0 0;color:inherit;opacity:.86}
+@media(max-width:535px){main{display:block}figure{max-width:240px;margin:auto}aside{margin-top:12px}section{grid-template-columns:repeat(8,1fr);gap:4px}strong{font-size:16px}button span{font-size:9px;top:0;left:0}audio{margin:8px 0}}
+</style></head>
+<body><main>
+<figure><img id="still" alt=""><figcaption id="word"></figcaption></figure>
+<aside>
+<nav><button id="prev" aria-label="Nakaraang panel">‹</button><div style="text-align:center"><small id="time"></small><strong id="caption"></strong></div><button id="next" aria-label="Susunod na panel">›</button></nav>
+<audio id="track" controls preload="auto" src="data:audio/mpeg;base64,__AUDIO__"></audio>
+<section id="list" aria-label="Mga panel"></section>
+<p><b>Ang Upuan ni Tatay</b> · I-play ang boses ni Kuya Pedro o pumili ng eksena. Gamitin ang mga arrow para lumipat ng panel.</p>
+</aside></main>
+<script>
+const frames=__FRAMES__,words=__WORDS__;
+const el=id=>document.getElementById(id),track=el('track');
+let current=-1,group=-1;
+window.ready=new Promise(resolve=>track.readyState?resolve(true):track.addEventListener('loadedmetadata',()=>resolve(true),{once:true}));
+function jump(i){
+  const n=(i+frames.length)%frames.length;
+  track.currentTime=frames[n].at+.001;
+  refresh();
+}
+function refresh(){
+  const t=track.currentTime||0;
+  const i=Math.max(0,frames.findLastIndex(f=>f.at<=t+.0001));
+  if(i!==current){
+    const f=frames[i];current=i;
+    el('still').src=f.jpeg;el('still').alt=f.label;
+    el('caption').textContent=f.label;
+    el('time').textContent='PANEL '+f.id+' / '+frames.length+'  ·  '+f.at.toFixed(2)+'s';
+    const k=Math.min(Math.floor(i/8)*8,frames.length-8);
+    if(group!==k){
+      el('list').replaceChildren();group=k;
+      frames.slice(k,k+8).forEach((p,n)=>{
+        const b=document.createElement('button'),im=new Image(),s=document.createElement('span');
+        b.onclick=()=>jump(k+n);b.title=p.label;im.src=p.jpeg;im.alt='';s.textContent=p.id;
+        b.append(im,s);el('list').append(b);
+      });
+    }
+    [...el('list').children].forEach((b,j)=>b.setAttribute('aria-current',j+k===i?'true':'false'));
+  }
+  const w=words.findLast(w=>w.s<=t&&t<w.e);
+  el('word').textContent=track.ended?'':w?.w||'';
+}
+el('prev').onclick=()=>jump(current-1);el('next').onclick=()=>jump(current+1);
+document.addEventListener('keydown',e=>{
+  if(e.target===track)return;
+  if(e.key==='ArrowRight')jump(current+1);
+  if(e.key==='ArrowLeft')jump(current-1);
+});
+let raf;
+function follow(){cancelAnimationFrame(raf);refresh();if(!track.paused&&!track.ended)raf=requestAnimationFrame(follow)}
+track.onplay=follow;track.onseeked=refresh;track.ontimeupdate=refresh;track.onended=refresh;refresh();
+</script></body></html>

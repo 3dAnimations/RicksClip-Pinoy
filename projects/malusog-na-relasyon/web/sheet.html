@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="s" width="1800" height="1250"></canvas>
+<script type="module">
+import { rick } from './toon.js';
+import { CAST } from '../malusog-na-relasyon_cast.js';
+const c = document.getElementById('s'), g = c.getContext('2d');
+g.fillStyle = '#f3ead8'; g.fillRect(0, 0, 1800, 1250);
+g.fillStyle = '#2b211d'; g.font = '900 37px Arial'; g.textAlign = 'center';
+g.fillText('BAKIT PARANG NAKABABAGOT ANG MALUSOG NA RELASYON? — CAST SHEET', 900, 46);
+g.font = '700 22px Arial'; g.fillStyle = '#7a6552';
+g.fillText('ricks-clip locked look (characters/rick.js) · NEW cast, designed 2026-12-22 · for Josh approval before building', 900, 78);
+const ROWS = [
+  { label: 'MAIN POSE', items: [
+    ['josh',     { expr: 'grin',    R: 'wave',  look: 0 }],
+    ['ana',      { expr: 'smile',   R: 'holdUp',  propR: 'phone', look: 0.5 }],
+    ['ben',      { expr: 'smile',   L: 'hang',  R: 'hang' }],
+    ['rico',     { expr: 'stern',   L: 'cross', R: 'cross' }],
+    ['pinsan',   { expr: 'smile',   R: 'wave' }],
+    ['kaibigan', { expr: 'grin',    L: 'hip',   R: 'hang' }],
+  ]},
+  { label: 'ALT EXPRESSION / BEAT', items: [
+    ['josh',     { expr: 'smile',   R: 'point' }],
+    ['ana',      { expr: 'nervous', L: 'hang',  R: 'holdUp', propR: 'phone', look: 0.6 }],
+    ['ben',      { expr: 'beam',    R: 'thumb' }],
+    ['rico',     { expr: 'angry',   L: 'hip',   R: 'point' }],
+    ['pinsan',   { expr: 'laugh',   R: 'point' }],
+    ['kaibigan', { expr: 'laugh',   R: 'up' }],
+  ]},
+];
+const NAMES = { josh: 'JOSH — presenter', ana: 'ANA — lead', ben: 'BEN — healthy bf', rico: 'RICO — toxic ex', pinsan: 'PINSAN — extra', kaibigan: 'KAIBIGAN — extra' };
+const colW = 300, ground1 = 560, ground2 = 1120, scale = 0.62;
+ROWS.forEach((row, ri) => {
+  const ground = ri === 0 ? ground1 : ground2;
+  g.fillStyle = '#7a6552'; g.font = '900 22px Arial'; g.textAlign = 'left';
+  g.fillText(row.label, 24, ground - 440);
+  row.items.forEach(([key, opts], i) => {
+    const cx = colW * i + colW / 2;
+    g.fillStyle = 'rgba(43,33,29,0.10)';
+    g.beginPath(); g.ellipse(cx, ground + 6, 92, 14, 0, 0, 7); g.fill();
+    g.save(); g.translate(cx, ground); g.scale(scale, scale);
+    rick(g, CAST[key], opts);
+    g.restore();
+    g.fillStyle = '#2b211d'; g.font = '900 25px Arial'; g.textAlign = 'center';
+    g.fillText(NAMES[key], cx, ground + 48);
+    g.font = '700 19px Arial'; g.fillStyle = '#7a6552';
+    g.fillText(opts.expr + (opts.propR ? ' + ' + opts.propR : ''), cx, ground + 76);
+  });
+  g.strokeStyle = 'rgba(43,33,29,0.25)'; g.lineWidth = 3;
+  g.beginPath(); g.moveTo(16, ground + 10); g.lineTo(1784, ground + 10); g.stroke();
+});
+window.ready = true;
+</script></body></html>
